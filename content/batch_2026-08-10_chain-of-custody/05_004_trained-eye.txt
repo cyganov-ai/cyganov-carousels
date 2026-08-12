@@ -1,0 +1,132 @@
+NO: 004
+TITLE: Trained Eye
+CAPTION:
+Art school taught me what no startup does: how to be told my work is bad — and use it. Six years of reps, in nine slides. Nº 004. New file every Monday. Filed.
+
+Send it to someone who defends their drafts.
+DM:
+Trigger: someone comments “REPS”
+
+Reply in comments (public, 1 line):
+Sent. — check your DMs.
+
+DM message 1 — deliver first, no friction:
+For the record: here’s the critique checklist I use on my own work before anything ships.
+[LINK]
+
+DM message 2 — send only after they reply:
+Out of curiosity — what are you building? I read every one of these.
+
+Then: answer like a person. No pitch in the first exchange. Ever.
+
+=== GROUP Hook :: Hook — stop, open the gap, hand them the shareable line (01–03)
+
+=== SLIDE dark hook
+EYEBROW: Trained Eye
+H1: Art school taught me
+H1: what {no} startup does.
+SUB: How to be told
+SUB: your work is {bad}.
+PHOTO:
+ARROW:
+STAMP: 00:00:00:00 · Nº 004 · @cyganov · verified.
+CAP:
+For the record: six years of art school, and the single most useful thing was learning to hear "this is bad."
+TTCAP:
+Art school taught me what no startup does: how to be told my work is bad.
+
+and use it.
+
+Filed.
+#design #craft #creative #art
+
+=== SLIDE dark
+GHOST: TASTE
+EYEBROW: The difference
+H2: Founders defend.
+H2: Artists get
+H2: {critiqued}.
+BODY:
+One of those produces better work. The other produces a longer explanation of the same work.
+STAMP: Nº 004 · @cyganov
+CAP:
+A critique isn't an attack. It's information you paid for. Founders pay for it and refuse the delivery.
+
+=== SLIDE dark
+H2BIG: Taste is just
+H2BIG: rejection you've
+H2BIG: {survived} enough times.
+STAMP: Nº 004 · @cyganov
+CAP:
+This is the screenshot slide. Send it to the friend whose pitch deck hasn't changed in a year.
+
+=== GROUP Body :: Body — evidence: three moves, the number, the turn (04–08)
+
+=== SLIDE dark pos:top
+INDEX: Lesson 01
+RULE:
+H2: Do the boring
+H2: reps first.
+BODY:
+Years of drawing the same shapes before touching colour. Every founder wants the colour. The reps are what make the colour mean anything.
+STAMP: Nº 004 · @cyganov
+CAP:
+The reps are invisible in the final work. That's the point. That's also why everyone skips them.
+
+=== SLIDE dark pos:top
+INDEX: Lesson 02
+RULE:
+H2: Kill the part
+H2: you love most.
+BODY:
+It is usually the part you added for yourself. If a piece has one element you cannot justify to anyone else, that is the element that goes.
+STAMP: Nº 004 · @cyganov
+CAP:
+The part I loved most in my last project was the first thing three reviewers flagged. All three.
+
+=== SLIDE lime pos:top
+INDEX: Lesson 03
+RULE:
+H2: Show it before
+H2: it's finished.
+BODY:
+Finished work invites praise. Unfinished work invites the truth. Praise has never improved anything I made.
+SOFT: Save this one.
+STAMP: Nº 004 · @cyganov
+CAP:
+Save this one. Praise feels like fuel and works like anesthesia.
+
+=== SLIDE dark
+INDEX: Years drawing before painting
+STAT: 6
+BODY:
+At the time it felt like being held back. It was the only real advantage I got.
+STAMP: Nº 004 · @cyganov
+CAP:
+The real number: six. It felt like punishment at the time. It was the whole education.
+
+=== SLIDE dark pos:top
+INDEX: What changed
+RULE:
+H2: I stopped shipping
+H2: what I liked.
+H2: I ship what {holds}.
+BODY:
+Liking your own work is the least reliable signal available to you. It is also the one most founders optimise for. Show yours before it's ready. Today.
+STAMP: Nº 004 · @cyganov
+CAP:
+"Does it hold" is a different question from "do I like it." Only one survives contact with a stranger.
+
+=== GROUP CTA :: CTA — route the share, then the follow (09)
+
+=== SLIDE dark hook pos:mid
+EYEBROW: Trained Eye
+H2SM: A new one
+H2SM: every Monday.
+KW: Comment “REPS”
+KWNOTE:
+I’ll send you the critique checklist I use on my own work before anything ships.
+CTA2: Send this to someone who defends their work · Follow @cyganov
+STAMP: 00:00:00:00 · Nº 004 · @cyganov · verified.
+CAP:
+Next Monday: rules that build empires. Comment "REPS" and I’ll send the one-pager. New file every Monday. Filed.

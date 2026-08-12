@@ -1,0 +1,197 @@
+NO: R+S
+TITLE: Reels + Statics
+DM:
+Trigger: any keyword comment on a Reel or static.
+
+Public reply (1 line): Sent — check your DMs.
+
+DM 1: For the record: here's the one-pager.
+[LINK]
+
+DM 2 (only after they reply): What are you building? I read every one.
+
+No pitch in the first exchange. Ever.
+
+=== GROUP Reels :: Reels — 9:16 title cards, overlay on footage (01–07)
+
+=== SLIDE dark ar:9/16 safe
+STAMP: 00:00:00:00 · R01 · @cyganov · verified.
+CAP:
+For the record: I've been building AI faces and avatars since 2013 — HBO, Warner Bros., EA, PUBG.
+
+I know exactly how convincing a synthetic face gets, because I spent a decade making them. That's why I now build proof of what's real, instead of detection of what's fake.
+
+One file a week from here: the mistake, the fix, the receipt.
+
+Comment “RECORD” and I'll send the one-pager. Nº 001 is live below. Filed.
+TTCAP:
+For the record: I've been building AI faces and avatars since 2013.
+
+HBO, Warner Bros., EA, PUBG.
+
+Filed.
+
+=== SLIDE dark ar:9/16 safe
+STAMP: 00:00:00:00 · R02 · @cyganov · verified.
+CAP:
+For the record: every face in this clip is accounted for. The one on my screen was made this morning. The one talking wasn't.
+
+Telling the difference is about to be worth more than making them.
+
+Nº 001 is live — one post back. Filed.
+TTCAP:
+For the record: every face in this clip is accounted for.
+
+The one on my screen was made this morning.
+
+Filed.
+
+=== SLIDE dark ar:9/16 safe
+STAMP: 00:00:00:00 · R03 · @cyganov · verified.
+CAP:
+The turn from Nº 001, out loud.
+
+Nothing about the product changed. The sentence in front of it did. Your market has a date too — find it, and pricing conversations change rooms.
+
+Comment “EARLY” for the one-pager. Filed.
+TTCAP:
+The turn from Nº 001, out loud.
+
+Nothing about the product changed.
+
+Filed.
+
+=== SLIDE dark ar:9/16 safe
+STAMP: 00:00:00:00 · R04 · @cyganov · verified.
+CAP:
+For the record: generation is a commodity. Permission is the last asset in the stack that can't be copied — and almost nobody is building for it.
+
+That's the gap. Nº 003 goes deep on it Monday. Comment “CONSENT” if you want it early. Filed.
+TTCAP:
+For the record: generation is a commodity.
+
+Permission is the last asset in the stack that can't be copied.
+
+Filed.
+
+=== SLIDE dark ar:9/16 safe
+STAMP: 00:00:00:00 · R05 · @cyganov · verified.
+CAP:
+People don't buy what it does. They buy what it stops.
+
+Nº 002 lands tonight — what actually sells, with the receipts.
+
+Comment “SENTENCE” for the nine words. Filed.
+TTCAP:
+People don't buy what it does.
+
+They buy what it stops.
+
+Filed.
+
+=== SLIDE dark ar:9/16 safe
+STAMP: 00:00:00:00 · R06 · @cyganov · verified.
+CAP:
+Six years of drawing before colour was allowed. It felt like punishment. It was the whole education.
+
+Founders skip the reps and wonder why the taste never shows up.
+
+Comment “REPS” for the critique checklist. Filed.
+TTCAP:
+Six years of drawing before colour was allowed.
+
+It felt like punishment.
+
+Filed.
+
+=== SLIDE dark ar:9/16 safe
+STAMP: 00:00:00:00 · R07 · @cyganov · verified.
+CAP:
+For the record: everything on this account is numbered, dated and archived so you can check me later. That's the method.
+
+Nº 003 on Monday — your face is already a dataset. Filed.
+TTCAP:
+For the record: everything on this account is numbered, dated and archived so you can check me later.
+
+That's the method.
+
+Filed.
+
+=== GROUP Statics :: Statics — single-image posts (08–10)
+
+=== SLIDE dark ar:4/5
+H2BIG: Early is just
+H2BIG: wrong with
+H2BIG: {better excuses}.
+STAMP: Nº 001 · @cyganov
+CAP:
+This is the screenshot slide. It goes to the founder who says "the market isn't ready."
+
+Full file drops in a few hours — three calls I got wrong being three years early, with the receipts.
+
+Comment “EARLY” for the one-pager. Filed.
+TTCAP:
+This is the screenshot slide.
+
+It goes to the founder who says "the market isn't ready." Full file drops in a few hours.
+
+Filed.
+
+=== SLIDE dark ar:1/1
+INDEX: Months building for nobody
+STAT: 18
+STAMP: Nº 001 · @cyganov
+CAP:
+The real number: eighteen. Months building for a market that wasn't there yet.
+
+Save this for the next time "early" feels like a strategy.
+
+Full story in Nº 001. Filed.
+TTCAP:
+The real number: eighteen.
+
+Months building for a market that wasn't there yet.
+
+Filed.
+
+=== SLIDE dark ar:4/5
+INDEX: Words that changed the pricing
+STAT: 9
+STAMP: Nº 002 · @cyganov
+CAP:
+The real number: nine. One nine-word sentence rewritten. Everything else untouched.
+
+The full file is Nº 002. Comment “SENTENCE” and I'll send it. Filed.
+TTCAP:
+The real number: nine.
+
+One nine-word sentence rewritten.
+
+Filed.
+
+=== GROUP Stories :: Stories — 9:16 frames for the highlights (11–15)
+
+=== SLIDE dark ar:9/16 safe
+STAMP: ST1 · @cyganov
+CAP:
+Shoot: camera to face, one line, unscripted. The roughness is the point. Add to START HERE.
+
+=== SLIDE dark ar:9/16 safe
+STAMP: ST2 · @cyganov
+CAP:
+Screen-record scrolling a deck in this editor. Proof the account runs on the stack it talks about.
+
+=== SLIDE dark ar:9/16 safe
+STAMP: ST3 · @cyganov
+CAP:
+Poll sticker: Yes, it hurt / Still waiting. Your first DM-stage signal.
+
+=== SLIDE dark ar:9/16 safe
+STAMP: ST4 · @cyganov
+CAP:
+Question sticker. Answers become next week's Reels.
+
+=== SLIDE dark ar:9/16 safe
+STAMP: ST5 · @cyganov
+CAP:
+Pin to the ASK highlight. Takes the AI-label question off the table before anyone asks.

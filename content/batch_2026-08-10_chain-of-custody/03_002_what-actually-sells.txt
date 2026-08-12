@@ -1,0 +1,132 @@
+NO: 002
+TITLE: What Actually Sells
+CAPTION:
+Nobody buys your tech. They buy the fear. Same product, different sentence — here's the sentence. Nº 002. New file every Monday. Filed.
+
+Send it to whoever writes your pitch.
+DM:
+Trigger: someone comments “SENTENCE”
+
+Reply in comments (public, 1 line):
+Sent. — check your DMs.
+
+DM message 1 — deliver first, no friction:
+For the record: here’s the nine-word sentence, plus the three re-frames I use before any pricing call.
+[LINK]
+
+DM message 2 — send only after they reply:
+Out of curiosity — what are you building? I read every one of these.
+
+Then: answer like a person. No pitch in the first exchange. Ever.
+
+=== GROUP Hook :: Hook — stop, open the gap, hand them the shareable line (01–03)
+
+=== SLIDE dark hook
+EYEBROW: What Actually Sells
+H1: Nobody buys your tech.
+H1: They buy the {fear}.
+SUB: Same product.
+SUB: Different {sentence}.
+PHOTO:
+ARROW:
+STAMP: 00:00:00:00 · Nº 002 · @cyganov · verified.
+CAP:
+For the record: nothing in this file is theory. Every line got tested against a deal that closed or one that didn't.
+TTCAP:
+Nobody buys your tech.
+
+They buy the fear.
+
+Filed.
+#marketing #sales #pricing #smallbusiness
+
+=== SLIDE dark
+GHOST: FEAR
+EYEBROW: The mistake
+H2: You are selling
+H2: the thing you
+H2: {built}.
+BODY:
+They are buying the thing they avoid. Those are almost never the same object, and the gap is where your pipeline dies.
+STAMP: Nº 002 · @cyganov
+CAP:
+The gap between what you built and what they avoid — that's where every stalled deal in your pipeline lives.
+
+=== SLIDE dark
+H2BIG: People don't buy
+H2BIG: what it does.
+H2BIG: They buy what it {stops}.
+STAMP: Nº 002 · @cyganov
+CAP:
+This is the screenshot slide. Send it to whoever owns your landing page.
+
+=== GROUP Body :: Body — evidence: three moves, the number, the turn (04–08)
+
+=== SLIDE dark pos:top
+INDEX: Move 01
+RULE:
+H2: Sell the loss,
+H2: not the gain.
+BODY:
+Losing something outweighs gaining the same thing by roughly double, in every study anyone has run. Your feature list is a gain. Rewrite it as a loss.
+STAMP: Nº 002 · @cyganov
+CAP:
+Loss aversion isn't a trick. It's the order people already think in. Your copy either matches it or fights it.
+
+=== SLIDE dark pos:top
+INDEX: Move 02
+RULE:
+H2: Name the day,
+H2: not the outcome.
+BODY:
+Nobody budgets for better. Everyone budgets for a date. If your category has a compliance deadline, that date is worth more than your roadmap.
+STAMP: Nº 002 · @cyganov
+CAP:
+"Q3" closes. "Better" doesn't. A date is the only feature every buyer understands.
+
+=== SLIDE lime pos:top
+INDEX: Move 03
+RULE:
+H2: Price against the
+H2: alternative cost.
+BODY:
+Not against competitors. Against what the problem costs them per quarter. The number they compare you to is the number you choose to put in front of them.
+SOFT: Save this one.
+STAMP: Nº 002 · @cyganov
+CAP:
+Save this one. Price against their cost and the negotiation changes rooms.
+
+=== SLIDE dark
+INDEX: Words that changed the pricing
+STAT: 9
+BODY:
+Nine words in front of the same demo. Nothing behind it moved.
+STAMP: Nº 002 · @cyganov
+CAP:
+The real number: nine. I rewrote one nine-word sentence and left everything else alone.
+
+=== SLIDE dark pos:top
+INDEX: What changed
+RULE:
+H2: I stopped pitching
+H2: and started
+H2: {quoting them}.
+BODY:
+Their language, their deadline, their number. The demo stayed identical. The close rate did not. Your buyers are writing your pitch right now. Read it back to them.
+STAMP: Nº 002 · @cyganov
+CAP:
+The best pitch I ever gave was their own email, read back to them slowly.
+
+=== GROUP CTA :: CTA — route the share, then the follow (09)
+
+=== SLIDE dark hook pos:mid
+EYEBROW: What Actually Sells
+H2SM: A new one
+H2SM: every Monday.
+KW: Comment “SENTENCE”
+KWNOTE:
+I’ll send you the nine-word sentence, plus the three re-frames I use before any pricing call.
+CTA2: Send this to whoever writes your pitch · Follow @cyganov
+STAMP: 00:00:00:00 · Nº 002 · @cyganov · verified.
+CAP:
+Next Monday: the future, early. Comment "SENTENCE" and I’ll send the one-pager. New file every Monday. Filed.

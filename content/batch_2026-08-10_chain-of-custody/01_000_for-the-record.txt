@@ -1,0 +1,132 @@
+NO: 000
+TITLE: For The Record
+CAPTION:
+For the record: I've been faking faces since 2013 — HBO, Warner Bros., EA, PUBG. Thirteen years of building digital humans, and now I build the proof they're real. Three things I believe about synthetic media, and what I publish here every week. Nº 000. New file every Monday. Filed.
+
+Follow if you build anything with faces.
+DM:
+Trigger: someone comments “RECORD”
+
+Reply in comments (public, 1 line):
+Sent. — check your DMs.
+
+DM message 1 — deliver first, no friction:
+For the record: here’s the one-page version of Nº 000 — who I am, what I build, and what lands here every Monday.
+[LINK]
+
+DM message 2 — send only after they reply:
+Out of curiosity — what are you building? I read every one of these.
+
+Then: answer like a person. No pitch in the first exchange. Ever.
+
+=== GROUP Hook :: Hook — stop, open the gap, hand them the shareable line (01–03)
+
+=== SLIDE dark hook
+EYEBROW: For The Record
+H1: I've been faking
+H1: faces since {2013}.
+SUB: Now I build the proof
+SUB: they're {real}.
+PHOTO:
+ARROW:
+STAMP: 00:00:00:00 · Nº 000 · @cyganov · verified.
+CAP:
+For the record: this is the only post here that's about me. Everything after it is about the work.
+TTCAP:
+For the record: I've been faking faces since 2013.
+
+HBO, Warner Bros., EA, PUBG.
+
+Filed.
+#ai #deepfake #aitools #buildinpublic
+
+=== SLIDE dark
+GHOST: FACES
+EYEBROW: The work
+H2: HBO. Warner Bros.
+H2: EA. PUBG.
+H2: Then {my own}.
+BODY:
+Thirteen years building digital humans before anyone called it AI. I know exactly how convincing a synthetic face gets, because I spent a decade making them.
+STAMP: Nº 000 · @cyganov
+CAP:
+I didn't arrive at AI. I was already inside it when the rest of the industry showed up and gave it a name.
+
+=== SLIDE dark
+H2BIG: The tech I built to
+H2BIG: fake people is the tech
+H2BIG: I build to {protect} them.
+STAMP: Nº 000 · @cyganov
+CAP:
+This is the screenshot slide. It's also the whole reason this account exists.
+
+=== GROUP Body :: Body — evidence: three moves, the number, the turn (04–08)
+
+=== SLIDE dark pos:top
+INDEX: Belief 01
+RULE:
+H2: Detection is a race
+H2: you lose slowly.
+BODY:
+Every detector trains the next generator. Proving an original is a record you keep once, and records only get cheaper.
+STAMP: Nº 000 · @cyganov
+CAP:
+I have watched detection lose to generation for a decade. The asymmetry is not close and it is not improving.
+
+=== SLIDE dark pos:top
+INDEX: Belief 02
+RULE:
+H2: Permission is the
+H2: only scarce thing left.
+BODY:
+Generation costs nothing now. The right to use a specific face, voice or body is the last asset in the stack that can't be copied.
+STAMP: Nº 000 · @cyganov
+CAP:
+Ask yourself who owns the right to your face right now. The honest answer is nobody has decided.
+
+=== SLIDE lime pos:top
+INDEX: Belief 03
+RULE:
+H2: I'd rather be wrong
+H2: in public.
+BODY:
+Most founders publish conclusions. I publish the calls I got wrong, with the cost attached, because that's the only content in this category anyone can verify.
+SOFT: Save this one.
+STAMP: Nº 000 · @cyganov
+CAP:
+Save this one. It's the standard I'm holding myself to in public, which means you get to check.
+
+=== SLIDE dark
+INDEX: Years building digital humans
+STAT: 13
+BODY:
+Long enough to watch the thing I was proud of become the thing people are afraid of.
+STAMP: Nº 000 · @cyganov
+CAP:
+The real number: thirteen. Long enough to be proud of the work and uneasy about where it went.
+
+=== SLIDE dark pos:top
+INDEX: What I do here
+RULE:
+H2: One file a week.
+H2: The mistake, the
+H2: fix, the {receipt}.
+BODY:
+No theory you can read anywhere else. Numbered, dated and archived so you can check whether I was right. Start with Nº 001.
+STAMP: Nº 000 · @cyganov
+CAP:
+Numbered, dated, archived. If I get something wrong you'll be able to find it later — that's the point.
+
+=== GROUP CTA :: CTA — route the share, then the follow (09)
+
+=== SLIDE dark hook pos:mid
+EYEBROW: For The Record
+H2SM: New file
+H2SM: every Monday.
+KW: Comment “RECORD”
+KWNOTE:
+I’ll send you the one-page version of Nº 000 — who I am, what I build, and what lands here every Monday.
+CTA2: Follow if you build anything with faces · Follow @cyganov
+STAMP: 00:00:00:00 · Nº 000 · @cyganov · verified.
+CAP:
+Start with Nº 001. Comment "RECORD" and I’ll send the one-pager. New file every Monday. Filed.

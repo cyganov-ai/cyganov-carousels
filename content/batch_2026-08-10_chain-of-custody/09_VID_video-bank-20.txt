@@ -1,0 +1,438 @@
+NO: VID
+TITLE: Video Bank · 20
+DM:
+Trigger: a keyword comment on any video.
+
+Public reply (1 line): Sent — check your DMs.
+
+DM 1 (deliver, no friction): For the record: here's the one-pager. [LINK]
+
+DM 2 (only after they reply): What are you building? I read every one.
+
+Keywords: RECORD · EARLY · SENTENCE · CONSENT · REPS · STREAK
+
+=== GROUP Avatar 1 :: Avatar 1 — small business owners: money leaking somewhere they can't see
+
+=== SLIDE dark ar:9/16 safe
+STAMP: 00:00:00:00 · V01 · @cyganov · verified.
+CAP:
+You think you're losing on price. You're losing on response time.
+
+I tested it: same offer, same deck, replies inside 10 minutes instead of same-day. Close rate moved before I touched pricing.
+
+The 3 automations I run, and the one I'd start with, are in the pinned comment.
+
+Comment “SENTENCE” and I'll send the pricing re-frame that goes with it. Filed.
+TTCAP:
+You think you're losing on price.
+
+You're losing on response time.
+
+Filed.
+SAY:
+Your competitor isn't cheaper than you. They reply in four minutes and you reply in a day. That's the whole gap. I fixed mine with one automation and the close rate moved before the pricing did.
+PAIN:
+Speed loses more deals than price does — and nobody audits it — Trigger: names a loss they can't see. Ends on an instruction they can run today.
+
+=== SLIDE dark ar:9/16 safe
+STAMP: 00:00:00:00 · V02 · @cyganov · verified.
+CAP:
+The voice on the call matched. The invoice looked right. The person didn't exist.
+
+This is landing on small companies now, not just banks. It costs nothing to defend against and almost nobody has the protocol written down.
+
+The two checks I use are in the caption above — read them, they take 30 seconds each.
+
+Send this to whoever pays your invoices. Filed.
+TTCAP:
+The voice on the call matched.
+
+The invoice looked right.
+
+Filed.
+SAY:
+A supplier emailed, the voice on the call matched, the invoice looked right. None of it was. This is happening to small companies now, not just banks. Two checks stop almost all of it.
+PAIN:
+Deepfake invoice fraud is hitting SMBs and most owners have no protocol — Trigger: fear with a cheap fix. Highest send rate of the set — people forward this to their finance person.
+
+=== SLIDE dark ar:9/16 safe
+STAMP: 00:00:00:00 · V03 · @cyganov · verified.
+CAP:
+Nine words. Same demo, same product, same price.
+
+I stopped describing what it does and started naming what it stops. That's the entire change.
+
+The nine words are in Nº 002 — and I'll send you the three re-frames I use before any pricing call.
+
+Comment “SENTENCE”. Filed.
+TTCAP:
+Nine words.
+
+Same demo, same product, same price.
+
+Filed.
+SAY:
+Your feature list is a gain. Every buyer thinks in losses. I rewrote nine words in front of the same demo and stopped explaining what it does. Close rate changed, product didn't.
+PAIN:
+Selling features to buyers who think in risk — Trigger: names the exact mistake in their live pitch deck. Loop closes on a number.
+
+=== SLIDE dark ar:9/16 safe
+STAMP: 00:00:00:00 · V04 · @cyganov · verified.
+CAP:
+Reach is the cheapest thing you can buy and the least useful thing you can own.
+
+One person seeing you three times beats three people seeing you once, every time, in every category I've tested.
+
+How to pick that one channel is above — it takes about 20 minutes.
+
+Nº 002 goes deeper. Filed.
+TTCAP:
+Reach is the cheapest thing you can buy and the least useful thing you can own.
+
+One person seeing you three times beats three people seeing you once, every time, in every category I've tested.
+
+Filed.
+SAY:
+Most small businesses buy reach. Reach is the cheapest thing in the market and the least useful. What you actually need is one channel where the same person sees you three times.
+PAIN:
+Spending on impressions that never repeat — Trigger: reframes a cost they already resent. The value lands in one sentence they can act on.
+
+=== SLIDE dark ar:9/16 safe
+STAMP: 00:00:00:00 · V05 · @cyganov · verified.
+CAP:
+Free tier means you're the training data. That's not a conspiracy, it's the terms you clicked through.
+
+I'm not telling you to stop using them. I'm telling you to change three settings, which takes about four minutes.
+
+The three are listed above in order.
+
+Follow — I do one of these every week. Filed.
+TTCAP:
+Free tier means you're the training data.
+
+That's not a conspiracy, it's the terms you clicked through.
+
+Filed.
+SAY:
+Free tiers train on your inputs. Most owners paste client data into them daily without reading a line of the terms. There are three settings that fix this and they take four minutes.
+PAIN:
+Using free AI tools without knowing what happens to the data — Trigger: a specific, checkable risk. Caption carries the fix so they must read it.
+
+=== SLIDE dark ar:9/16 safe
+STAMP: 00:00:00:00 · V06 · @cyganov · verified.
+CAP:
+I called it a positioning problem for eight months.
+
+It was a demand problem from week one, and every number was saying so. Positioning is what founders call demand problems when they don't want to change the product.
+
+How to tell them apart in one question is above.
+
+Comment “EARLY” for the full breakdown. Filed.
+TTCAP:
+I called it a positioning problem for eight months.
+
+It was a demand problem from week one, and every number was saying so.
+
+Filed.
+SAY:
+The market I actually had would have paid a tenth of what I was asking. I called it a positioning problem for eight months. It was a demand problem the whole time and the numbers were telling me.
+PAIN:
+Refusing to read demand signals as demand signals — Trigger: confession, not advice. The credibility comes from the cost being named.
+
+=== SLIDE dark ar:9/16 safe
+STAMP: 00:00:00:00 · V07 · @cyganov · verified.
+CAP:
+Every hire before the reason exists makes the turn slower.
+
+Speed was the only real asset I had. I traded it for something that looked like a company from the outside.
+
+The one question I ask before any hire now is above.
+
+Nº 001 has the whole story with the numbers. Filed.
+TTCAP:
+Every hire before the reason exists makes the turn slower.
+
+Speed was the only real asset I had.
+
+Filed.
+SAY:
+Every person I added before the reason existed made the pivot slower. Speed was the only real asset I had and I traded it for the appearance of a company. Headcount is not progress.
+PAIN:
+Confusing headcount with traction — Trigger: contradicts the default founder instinct. Strong save rate.
+
+=== GROUP Avatar 2 :: Avatar 2 — solo operators and nomads: no leverage, no structure, replaceable
+
+=== SLIDE dark ar:9/16 safe
+STAMP: 00:00:00:00 · V08 · @cyganov · verified.
+CAP:
+Fifteen years. Motivation has arrived on schedule exactly zero times.
+
+So I stopped negotiating with myself every morning and booked the slot instead. The work got worse for two weeks and better for the two years after.
+
+The three rules are above, in the order I'd start them.
+
+Comment “STREAK” and I'll send the one-page system. Filed.
+TTCAP:
+Fifteen years.
+
+Motivation has arrived on schedule exactly zero times.
+
+Filed.
+SAY:
+Motivation has never once arrived on schedule, not for me and not for anyone I've worked with. I stopped waiting to feel like it and booked the same slot every morning. The work got worse for two weeks and better for two years.
+PAIN:
+Waiting to feel ready, then blaming willpower — Trigger: removes the shame, replaces it with a mechanic. Highest follow rate of the set.
+
+=== SLIDE dark ar:9/16 safe
+STAMP: 00:00:00:00 · V09 · @cyganov · verified.
+CAP:
+You're funding the product with services and the services are eating the product.
+
+It's not a discipline problem. It's that every hour is for sale. Two of mine aren't, and that's the whole system.
+
+Which two, and why the first ones, is above.
+
+Send this to whoever you complain to about it. Filed.
+TTCAP:
+You're funding the product with services and the services are eating the product.
+
+It's not a discipline problem.
+
+Filed.
+SAY:
+Every solo operator I know is funding a product with services and losing the product. The fix isn't discipline, it's a hard rule about which hours are unsellable. Mine are the first two.
+PAIN:
+Services quietly consuming the product they were meant to fund — Trigger: names a slow loss they feel but haven't articulated. Sends well between freelancers.
+
+=== SLIDE dark ar:9/16 safe
+STAMP: 00:00:00:00 · V10 · @cyganov · verified.
+CAP:
+The model isn't coming for you. The person in your category who restructured their week around it already is.
+
+I've watched it happen in mine twice this year.
+
+The three tasks I'd hand over first are above — start with the third one, it's the least precious.
+
+Follow, one of these lands every week. Filed.
+TTCAP:
+The model isn't coming for you.
+
+The person in your category who restructured their week around it already is.
+
+Filed.
+SAY:
+The replacement risk isn't the model. It's the person in your category who reorganised their week around it while you were arguing about whether it counts as real work.
+PAIN:
+Fear of obsolescence with no concrete next step — Trigger: converts anxiety into a task. Deliberately unsentimental.
+
+=== SLIDE dark ar:9/16 safe
+STAMP: 00:00:00:00 · V11 · @cyganov · verified.
+CAP:
+Twenty minutes. Not two hours.
+
+A stupid bar cleared daily beats a serious one cleared sometimes, and it isn't close. Every system I've built on ambition broke on the first bad week, and there's always a bad week.
+
+How to set the number is above.
+
+Comment “STREAK” for the sheet I actually use. Filed.
+TTCAP:
+Twenty minutes.
+
+Not two hours.
+
+Filed.
+SAY:
+Twenty minutes, not two hours. A stupid bar cleared daily beats a serious one cleared occasionally and it isn't close. I've never once regretted making a target smaller.
+PAIN:
+Ambitious targets that break on the first bad week — Trigger: permission. Easy to send, easy to save, low resistance.
+
+=== SLIDE dark ar:9/16 safe
+STAMP: 00:00:00:00 · V12 · @cyganov · verified.
+CAP:
+The part you love most is usually the part you added for yourself.
+
+Six years of art school and this is the rule that survived: if you can't justify an element to anyone but you, it goes.
+
+The full critique checklist is what I run before anything ships.
+
+Comment “REPS” and I'll send it. Filed.
+TTCAP:
+The part you love most is usually the part you added for yourself.
+
+Six years of art school and this is the rule that survived: if you can't justify an element to anyone but you, it goes.
+
+Filed.
+SAY:
+Art school taught me to kill the part I loved most, because it's usually the part I added for myself. If there's one element you can't justify to anyone else, that's the one that goes.
+PAIN:
+Attachment to the wrong parts of your own work — Trigger: craft rule, not productivity advice. Differentiates him from every business account.
+
+=== SLIDE dark ar:9/16 safe
+STAMP: 00:00:00:00 · V13 · @cyganov · verified.
+CAP:
+There is no internal signal that tells you which one you are. None.
+
+I was three years early. On the bank statement that's indistinguishable from wrong.
+
+The two external checks I use now are above — both take a day, not a quarter.
+
+Comment “EARLY” for the full file. Filed.
+TTCAP:
+There is no internal signal that tells you which one you are.
+
+None.
+
+Filed.
+SAY:
+There is no internal signal that separates them. None. You find out from the outside and you usually find out late. I was three years early and the bank statement recorded it as wrong.
+PAIN:
+Mistaking conviction for evidence — Trigger: an unresolvable feeling, named precisely. Very high send rate among founders.
+
+=== GROUP Avatar 3 :: Avatar 3 — creators building with AI: invisible, copyable, unprotected
+
+=== SLIDE dark ar:9/16 safe
+STAMP: 00:00:00:00 · V14 · @cyganov · verified.
+CAP:
+A photo of you is a record. A model of you is a function that can produce you.
+
+Every law we have was written for the first thing.
+
+The three checks that tell you if your likeness is already in a training set are above.
+
+Comment “CONSENT” and I'll send the full map. Filed.
+TTCAP:
+A photo of you is a record.
+
+A model of you is a function that can produce you.
+
+Filed.
+SAY:
+Nobody asked you and nobody had to. A photo of you is history. A model of you is a capability. The law was written for the first one and we're all living in the second.
+PAIN:
+Likeness taken without consent, and no idea what to do about it — Trigger: personal stakes, universal. The single most shareable line in the bank.
+
+=== SLIDE dark ar:9/16 safe
+STAMP: 00:00:00:00 · V15 · @cyganov · verified.
+CAP:
+Every detector you build trains the next generator. That's the mechanism, not an opinion.
+
+Detection gets more expensive every year. A record you keep once gets cheaper. Only one of those compounds in your favour.
+
+What to record and when is above.
+
+Nº 003 goes all the way in on Monday. Filed.
+TTCAP:
+Every detector you build trains the next generator.
+
+That's the mechanism, not an opinion.
+
+Filed.
+SAY:
+Every detector trains the next generator. That's not pessimism, that's the mechanism. Proving an original is a record you keep once, and records get cheaper every year while detection gets more expensive.
+PAIN:
+Trusting detection tools that are structurally losing — Trigger: contrarian and technically defensible. Attracts the exact audience he wants.
+
+=== SLIDE dark ar:9/16 safe
+STAMP: 00:00:00:00 · V16 · @cyganov · verified.
+CAP:
+Same tool, same defaults, same output as everyone else.
+
+The differentiator was never the model. It's the constraint you refuse to break. Mine is two typefaces and one colour, and I've never broken it.
+
+How to pick yours is above — it takes an hour and it's permanent.
+
+Follow, I publish the system every Monday. Filed.
+TTCAP:
+Same tool, same defaults, same output as everyone else.
+
+The differentiator was never the model.
+
+Filed.
+SAY:
+Same tool, same defaults, same output. The differentiator isn't the model, it's the constraint you refuse to break. Mine is two fonts and one accent colour, forever.
+PAIN:
+AI-generated work that's technically fine and completely invisible — Trigger: aesthetic pain most creators feel and can't name. High save rate.
+
+=== SLIDE dark ar:9/16 safe
+STAMP: 00:00:00:00 · V17 · @cyganov · verified.
+CAP:
+Account-level AI labels are being tested right now.
+
+If that label arrives before your disclosure does, it reads like you were hiding something. If yours comes first, it's just how you work.
+
+Mine is one line, and it's above.
+
+Save this before you need it. Filed.
+TTCAP:
+Account-level AI labels are being tested right now.
+
+If that label arrives before your disclosure does, it reads like you were hiding something.
+
+Filed.
+SAY:
+Platforms are rolling out account-level AI labels. If disclosure arrives as a penalty it looks like you were hiding something. If it arrives from you first, it's just a standard.
+PAIN:
+Getting flagged as AI-generated with no control over the framing — Trigger: a deadline they didn't know existed. Urgency without manufactured drama.
+
+=== SLIDE dark ar:9/16 safe
+STAMP: 00:00:00:00 · V18 · @cyganov · verified.
+CAP:
+Generation is a commodity. Permission isn't.
+
+The right to use a specific face, voice or body is the last thing in this stack that can't be copied — and almost nobody is building for it.
+
+Where that gap is, and who's already moving into it, is above.
+
+Comment “CONSENT” for the map. Filed.
+TTCAP:
+Generation is a commodity.
+
+Permission isn't.
+
+Filed.
+SAY:
+Generating a face costs nothing now. Copying a voice costs nothing. The only asset left in the stack that can't be duplicated is the right to use a specific person, and almost nobody is building for it.
+PAIN:
+Building on assets that are becoming free — Trigger: strategic, forward-looking. Pulls in the serious end of the audience.
+
+=== SLIDE dark ar:9/16 safe
+STAMP: 00:00:00:00 · V19 · @cyganov · verified.
+CAP:
+For the record: HBO, Warner Bros., EA, PUBG.
+
+Thirteen years building AI faces and avatars before anyone called it AI. I know how convincing they get because I made them.
+
+That's why I build proof of what's real now instead of better fakes.
+
+Comment “RECORD” and I'll send the one-pager on what I'm building. Filed.
+TTCAP:
+For the record: HBO, Warner Bros., EA, PUBG.
+
+Thirteen years building AI faces and avatars before anyone called it AI.
+
+Filed.
+SAY:
+HBO, Warner Bros., EA, PUBG. I know exactly how convincing a synthetic face gets because I spent a decade making them. That's why I build the proof now instead of the fake.
+PAIN:
+Not knowing who to trust on AI and likeness — Trigger: credential as hook. This is the follow-conversion video, not a reach video.
+
+=== SLIDE dark ar:9/16 safe
+STAMP: 00:00:00:00 · V20 · @cyganov · verified.
+CAP:
+Finished work invites praise. Unfinished work invites the truth.
+
+Every founder ships the polished version and then wonders why nobody said anything useful.
+
+Show it at 60%. The checklist for what to ask is above.
+
+Comment “REPS” and I'll send it. Filed.
+TTCAP:
+Finished work invites praise.
+
+Unfinished work invites the truth.
+
+Filed.
+SAY:
+Finished work invites praise. Unfinished work invites the truth. Every founder shows the polished version and wonders why the feedback is useless.
+PAIN:
+Only ever getting feedback that's too late to use — Trigger: reframes a habit as the cause of a problem. Strong comment driver.

@@ -1,0 +1,1211 @@
+NO: SIL
+TITLE: Silent Video · 50
+DM:
+Silent video play: reach through watch-time, not sound.
+
+Hook text must be readable in under 1 second, muted, on a small screen.
+Beat 2 lands around 3s, beat 3 near the end. Never more than 3 text beats.
+Caption finishes what the video starts — the read IS the watch time.
+Loop the last frame back to the first so the replay is free.
+
+=== GROUP Proof on screen
+
+=== SLIDE dark ar:9/16 safe
+STAMP: N01 · @cyganov · verified.
+CAP:
+I made the one on the left this morning. Took about forty seconds.
+
+The part that should bother you is not how good it looks. It is that nothing on your screen, no badge, no watermark, no setting, told you which one was which.
+
+That gap is the whole business I am in now.
+
+Comment CONSENT and I will send the map. Filed.
+TTCAP:
+I made the one on the left this morning.
+
+Took about forty seconds.
+
+Filed.
+SAY:
+ SHOT: your screen, a generated face loading in. You lean into frame beside it, same angle, same light.
+BEAT 2 (at 3s): 'Mine does.'
+BEAT 3 (at 7s): 'Nothing on the screen told you which.'
+ LENGTH: 8-11s. No cuts. One slow push-in if you can.
+PAIN:
+Silent video. Text carries everything. Hook must land inside 1s.
+
+=== SLIDE dark ar:9/16 safe
+STAMP: N02 · @cyganov · verified.
+CAP:
+Thirty seconds of audio in. A working clone out.
+
+Meanwhile a lot of banks still treat your voice as authentication, and a lot of families still take an emergency call at face value.
+
+Set a code word with yours this week. Something no model could guess. It takes ten minutes and it never expires.
+
+Send this to the person who would call you first. Filed.
+TTCAP:
+Thirty seconds of audio in.
+
+A working clone out.
+
+Filed.
+SAY:
+ SHOT: screen recording. Upload 30s of audio, hit generate, timer visible in corner.
+BEAT 2: the number of seconds elapsed, large.
+BEAT 3: 'That is your bank password.'
+ LENGTH: 10-14s, sped up 4x with the real timer showing.
+PAIN:
+Silent video. Text carries everything. Hook must land inside 1s.
+
+=== SLIDE dark ar:9/16 safe
+STAMP: N03 · @cyganov · verified.
+CAP:
+Same product. Same price. Same deck behind it.
+
+One sentence in front changed, and deals that had been sitting for a quarter started moving inside two weeks. I have rewritten a lot of things that did not matter. This one mattered.
+
+The nine words are in Nº 002, three posts back.
+
+Comment SENTENCE and I will send the re-frame. Filed.
+TTCAP:
+Same product.
+
+Same price.
+
+Filed.
+SAY:
+ SHOT: two browser tabs side by side, same product page, one headline swapped. You click between them, slowly, five times.
+BEAT 2: 'Nothing else changed.'
+BEAT 3: the close-rate number, on card.
+ LENGTH: 7-9s.
+PAIN:
+Silent video. Text carries everything. Hook must land inside 1s.
+
+=== SLIDE dark ar:9/16 safe
+STAMP: N04 · @cyganov · verified.
+CAP:
+No villain in this story. Just defaults, agreed to years ago, for a completely different reason.
+
+A photo of you is a record. A model trained on you is a function that can produce new versions of you forever. Every law we have was written for the first thing.
+
+Three checks that tell you where you stand are worth ten minutes.
+
+Comment CONSENT. Filed.
+TTCAP:
+No villain in this story.
+
+Just defaults, agreed to years ago, for a completely different reason.
+
+Filed.
+SAY:
+ SHOT: scroll a public dataset search or reverse image search, fast, hundreds of thumbnails flying past.
+BEAT 2: 'Nobody asked you.'
+BEAT 3: 'Nobody had to.'
+ LENGTH: 8-10s. Let the scroll blur.
+PAIN:
+Silent video. Text carries everything. Hook must land inside 1s.
+
+=== SLIDE dark ar:9/16 safe
+STAMP: N05 · @cyganov · verified.
+CAP:
+Not a conspiracy. It is the sentence you scrolled past to get to the button.
+
+I am not telling you to stop using the free tools. I use them. I am telling you that if you paste client data into one, you should know where it goes and which three settings change that.
+
+The three are pinned in my comments.
+
+Follow, one of these lands every week. Filed.
+TTCAP:
+Not a conspiracy.
+
+It is the sentence you scrolled past to get to the button.
+
+Filed.
+SAY:
+ SHOT: you scrolling a terms page on your phone, thumb moving fast, then stopping on one highlighted line.
+BEAT 2: 'Three settings fix this.'
+BEAT 3: 'Four minutes.'
+ LENGTH: 9-12s.
+PAIN:
+Silent video. Text carries everything. Hook must land inside 1s.
+
+=== SLIDE dark ar:9/16 safe
+STAMP: N06 · @cyganov · verified.
+CAP:
+You think you are losing on price. Check your response times before you touch your pricing.
+
+I ran this on my own pipeline. Same offer, same deck, replies inside ten minutes instead of same day. The close rate moved before I changed a single number.
+
+The automation I would start with is in my pinned comment.
+
+Save this one for your next slow week. Filed.
+TTCAP:
+You think you are losing on price.
+
+Check your response times before you touch your pricing.
+
+Filed.
+SAY:
+ SHOT: split screen of two inboxes, one reply timestamp four minutes out, one twenty hours out. Cursor circles both.
+BEAT 2: 'Same offer.'
+BEAT 3: 'One of them wins.'
+ LENGTH: 7-9s.
+PAIN:
+Silent video. Text carries everything. Hook must land inside 1s.
+
+=== SLIDE dark ar:9/16 safe
+STAMP: N07 · @cyganov · verified.
+CAP:
+The voice on the call matched. The email thread had history. The invoice looked exactly right, because it was built from a real one.
+
+This is landing on small companies now, not just banks, and almost nobody has a written protocol for it.
+
+The two checks I use take about thirty seconds each and they are in the caption above.
+
+Send this to whoever pays your invoices. Filed.
+TTCAP:
+The voice on the call matched.
+
+The email thread had history.
+
+Filed.
+SAY:
+ SHOT: an invoice PDF on screen. You zoom in on the details, logo, bank line, signature. All correct.
+BEAT 2: 'The person was not.'
+BEAT 3: 'Two checks stop this.'
+ LENGTH: 9-12s.
+PAIN:
+Silent video. Text carries everything. Hook must land inside 1s.
+
+=== SLIDE dark ar:9/16 safe
+STAMP: N08 · @cyganov · verified.
+CAP:
+Research is the most comfortable way to avoid deciding. I can do it for weeks and feel productive the entire time.
+
+Now I keep three tabs and a deadline. Everything else closes. The decision gets worse information and gets made anyway, which turns out to be the trade that actually pays.
+
+Try it for one working day.
+
+Filed.
+TTCAP:
+Research is the most comfortable way to avoid deciding.
+
+I can do it for weeks and feel productive the entire time.
+
+Filed.
+SAY:
+ SHOT: your actual browser, tab bar crammed, you close them one by one, fast, until three remain.
+BEAT 2: 'This was my week.'
+BEAT 3: 'Three is the whole system.'
+ LENGTH: 8-11s. Satisfying pace on the closes.
+PAIN:
+Silent video. Text carries everything. Hook must land inside 1s.
+
+=== SLIDE dark ar:9/16 safe
+STAMP: N09 · @cyganov · verified.
+CAP:
+Everything on this account gets made in a tool I built for it. That is not a flex, it is the point.
+
+If I am going to talk about provenance and records, the least I can do is run on something I can open up and show you.
+
+Comment RECORD and I will send the one pager on what I am building.
+
+Filed.
+TTCAP:
+Everything on this account gets made in a tool I built for it.
+
+That is not a flex, it is the point.
+
+Filed.
+SAY:
+ SHOT: screen record of your carousel editor, slides generating and updating as you drag a slider. Fast.
+BEAT 2: 'I built this to post.'
+BEAT 3: 'The account runs on my own stack.'
+ LENGTH: 10-14s, 2x speed.
+PAIN:
+Silent video. Text carries everything. Hook must land inside 1s.
+
+=== SLIDE dark ar:9/16 safe
+STAMP: N10 · @cyganov · verified.
+CAP:
+It got the vocabulary. It missed the rhythm.
+
+Every sentence the same length, every paragraph the same shape, and a dash where a full stop should be. Once you see it you cannot unsee it, and your audience is learning to see it too.
+
+The fix is not better prompting. It is having something specific to say.
+
+Save this before your next caption. Filed.
+TTCAP:
+It got the vocabulary.
+
+It missed the rhythm.
+
+Filed.
+SAY:
+ SHOT: screen, two paragraphs side by side, yours and the model's. You highlight the tells in the model's one by one.
+BEAT 2: 'Found it in six seconds.'
+BEAT 3: 'Here is the tell.'
+ LENGTH: 10-13s.
+PAIN:
+Silent video. Text carries everything. Hook must land inside 1s.
+
+=== SLIDE dark ar:9/16 safe
+STAMP: N11 · @cyganov · verified.
+CAP:
+Ears, hairlines, hands, teeth. The tells move every release and they always move in one direction, which is away from you.
+
+This is why detection is a losing game. Every detector you build teaches the next generator exactly what to fix.
+
+Records do not have that problem. A record kept at creation does not care how good the fake gets.
+
+Filed.
+TTCAP:
+Ears, hairlines, hands, teeth.
+
+The tells move every release and they always move in one direction, which is away from you.
+
+Filed.
+SAY:
+ SHOT: a generated face, zooming slowly into the ear or the hairline until artefacts appear.
+BEAT 2: 'Every model has a weak spot.'
+BEAT 3: 'This one closes next version.'
+ LENGTH: 8-11s. The zoom is the whole video.
+PAIN:
+Silent video. Text carries everything. Hook must land inside 1s.
+
+=== SLIDE dark ar:9/16 safe
+STAMP: N12 · @cyganov · verified.
+CAP:
+I ran this on my own face on purpose, because it is the only face I have the right to do it with.
+
+That sentence is the entire argument. Generation is free now. Permission is the last thing in the stack that cannot be copied, and almost nobody is building the rails for it.
+
+Comment CONSENT for the map. Filed.
+TTCAP:
+I ran this on my own face on purpose, because it is the only face I have the right to do it with.
+
+That sentence is the entire argument.
+
+Filed.
+SAY:
+ SHOT: a grid of generated variants of your own face filling in, one by one, until the screen is full.
+BEAT 2: 'I consented to this.'
+BEAT 3: 'Nobody else in that grid would have.'
+ LENGTH: 9-12s.
+PAIN:
+Silent video. Text carries everything. Hook must land inside 1s.
+
+=== GROUP Making
+
+=== SLIDE dark ar:9/16 safe
+STAMP: N13 · @cyganov · verified.
+CAP:
+They made us draw for years before colour was allowed. At the time it read as hazing.
+
+Everything I have built since sits on that foundation, and the founders I watch skip it are always the ones asking why their taste never arrived.
+
+The reps do not show in the work. They are the work.
+
+Comment REPS for the checklist I still use. Filed.
+TTCAP:
+They made us draw for years before colour was allowed.
+
+At the time it read as hazing.
+
+Filed.
+SAY:
+ SHOT: your hand drawing, graphite only, close and tight. No face.
+BEAT 2: 'Art school.'
+BEAT 3: 'It felt like punishment.'
+BEAT 4: 'It was the whole education.'
+ LENGTH: 12-15s. Let the pencil sound carry if you keep audio.
+PAIN:
+Silent video. Text carries everything. Hook must land inside 1s.
+
+=== SLIDE dark ar:9/16 safe
+STAMP: N14 · @cyganov · verified.
+CAP:
+The part you love most is usually the part you added for yourself.
+
+Reviewers find it with unsettling accuracy. Mine flagged the same corner three separate times before I accepted that my favourite thing was the problem.
+
+If you cannot justify an element to a stranger, it goes. Yes, that one.
+
+Save this for whatever you are finishing this week. Filed.
+TTCAP:
+The part you love most is usually the part you added for yourself.
+
+Reviewers find it with unsettling accuracy.
+
+Filed.
+SAY:
+ SHOT: your screen or sketchbook. You select the best looking element and remove it. Hold on the emptier version.
+BEAT 2: 'Three people flagged it.'
+BEAT 3: 'They were right.'
+ LENGTH: 8-11s.
+PAIN:
+Silent video. Text carries everything. Hook must land inside 1s.
+
+=== SLIDE dark ar:9/16 safe
+STAMP: N15 · @cyganov · verified.
+CAP:
+Every finished thing I have shipped started as something I would not have shown anyone.
+
+The polish everyone wants is just reps, compressed. There is no version where you get the surface without the mileage, and I have looked for one my whole career.
+
+Show the ugly draft to someone honest this week.
+
+Filed.
+TTCAP:
+Every finished thing I have shipped started as something I would not have shown anyone.
+
+The polish everyone wants is just reps, compressed.
+
+Filed.
+SAY:
+ SHOT: fast montage of your rough drafts, sketches, bad layouts, then the final. Hard cuts, one per second.
+BEAT 2: 'Nobody sees this part.'
+BEAT 3: 'This part is the job.'
+ LENGTH: 10-13s.
+PAIN:
+Silent video. Text carries everything. Hook must land inside 1s.
+
+=== SLIDE dark ar:9/16 safe
+STAMP: N16 · @cyganov · verified.
+CAP:
+Taste looks like knowing. It is actually just having been wrong enough times to recognise the right one quickly.
+
+Nobody develops judgment from their successes. The eye sharpens on failures, examined slowly, without flinching.
+
+That is the least romantic sentence about creative work I know, and the most useful.
+
+Comment REPS. Filed.
+TTCAP:
+Taste looks like knowing.
+
+It is actually just having been wrong enough times to recognise the right one quickly.
+
+Filed.
+SAY:
+ SHOT: you photographing or filming one object from many positions, moving fast around it.
+BEAT 2: 'Nineteen were wrong.'
+BEAT 3: 'You only find out by shooting all twenty.'
+ LENGTH: 9-12s.
+PAIN:
+Silent video. Text carries everything. Hook must land inside 1s.
+
+=== SLIDE dark ar:9/16 safe
+STAMP: N17 · @cyganov · verified.
+CAP:
+Everyone has the same tools now, which means everyone has the same defaults, which means everything is converging.
+
+The only thing that cannot converge is a rule you refuse to break when breaking it would be easier.
+
+Mine is two typefaces and one accent. I have not broken it once, and the recognition arrived before the follower count did.
+
+Pick yours today. Filed.
+TTCAP:
+Everyone has the same tools now, which means everyone has the same defaults, which means everything is converging.
+
+The only thing that cannot converge is a rule you refuse to break when breaking it would be easier.
+
+Filed.
+SAY:
+ SHOT: you scrolling your own grid on a phone, the visual system repeating post after post.
+BEAT 2: 'That is the whole brand.'
+BEAT 3: 'Constraint beats creativity.'
+ LENGTH: 7-10s.
+PAIN:
+Silent video. Text carries everything. Hook must land inside 1s.
+
+=== SLIDE dark ar:9/16 safe
+STAMP: N18 · @cyganov · verified.
+CAP:
+Clean used to signal effort. Now it signals a template, and increasingly it signals a model.
+
+So I put the grain back, break the grid slightly, leave the hand visible. Not nostalgia. It is the fastest available proof that a person was here.
+
+That proof is about to be worth a lot more than it is today.
+
+Filed.
+TTCAP:
+Clean used to signal effort.
+
+Now it signals a template, and increasingly it signals a model.
+
+Filed.
+SAY:
+ SHOT: you deliberately roughing up a too-clean design, adding grain, breaking alignment slightly.
+BEAT 2: 'Perfect reads as generated.'
+BEAT 3: 'Rough reads as made.'
+ LENGTH: 8-11s.
+PAIN:
+Silent video. Text carries everything. Hook must land inside 1s.
+
+=== SLIDE dark ar:9/16 safe
+STAMP: N19 · @cyganov · verified.
+CAP:
+The ratio never improves. I have been doing this for thirteen years and it is still roughly forty to one.
+
+What changes is how fast you kill them. Early on I would defend a bad version for a week. Now it takes about an hour.
+
+Speed of admitting is the skill nobody puts on a résumé.
+
+Filed.
+TTCAP:
+The ratio never improves.
+
+I have been doing this for thirteen years and it is still roughly forty to one.
+
+Filed.
+SAY:
+ SHOT: a folder of rejected exports scrolling past, dozens of them, then one survivor.
+BEAT 2: 'Forty in.'
+BEAT 3: 'One out.'
+ LENGTH: 8-11s.
+PAIN:
+Silent video. Text carries everything. Hook must land inside 1s.
+
+=== SLIDE dark ar:9/16 safe
+STAMP: N20 · @cyganov · verified.
+CAP:
+You do not need to be comfortable on camera to build this. You need to be doing something worth watching.
+
+Hands, screens, tools, process. All of it is proof, and proof travels further than personality on a platform full of people talking.
+
+Start with what you already do every day.
+
+Filed.
+TTCAP:
+You do not need to be comfortable on camera to build this.
+
+You need to be doing something worth watching.
+
+Filed.
+SAY:
+ SHOT: pure process footage, your hands doing something skilled and repetitive. Tight crop.
+BEAT 2: 'People do not follow faces.'
+BEAT 3: 'They follow proof you can do it.'
+ LENGTH: 10-14s. Loop the last frame to the first.
+PAIN:
+Silent video. Text carries everything. Hook must land inside 1s.
+
+=== SLIDE dark ar:9/16 safe
+STAMP: N21 · @cyganov · verified.
+CAP:
+Once something looks done, people respond to the effort instead of the thing. They can see you committed, so they are kind.
+
+At sixty percent they tell you what is actually wrong, because there is obviously still time to fix it.
+
+The useful window closes much earlier than comfort allows.
+
+Comment REPS for what to ask. Filed.
+TTCAP:
+Once something looks done, people respond to the effort instead of the thing.
+
+They can see you committed, so they are kind.
+
+Filed.
+SAY:
+ SHOT: you texting a half finished piece to someone, screen visible, their reply landing.
+BEAT 2: 'Finished work gets praise.'
+BEAT 3: 'Unfinished work gets the truth.'
+ LENGTH: 8-11s.
+PAIN:
+Silent video. Text carries everything. Hook must land inside 1s.
+
+=== SLIDE dark ar:9/16 safe
+STAMP: N22 · @cyganov · verified.
+CAP:
+Defending to yourself is free and proves nothing. Defending to a stranger with no context is the only real test, because that stranger is who the work actually meets.
+
+Every element that survives that question earns its place. Most do not survive it.
+
+Run it on whatever you are finishing this week.
+
+Filed.
+TTCAP:
+Defending to yourself is free and proves nothing.
+
+Defending to a stranger with no context is the only real test, because that stranger is who the work actually meets.
+
+Filed.
+SAY:
+ SHOT: you walking through a finished layout, removing three elements in a row, quickly.
+BEAT 2: 'To a stranger.'
+BEAT 3: 'Not to myself.'
+ LENGTH: 7-10s.
+PAIN:
+Silent video. Text carries everything. Hook must land inside 1s.
+
+=== GROUP Before / after
+
+=== SLIDE dark ar:9/16 safe
+STAMP: N23 · @cyganov · verified.
+CAP:
+One element changed. The rest of the page is identical, including the price.
+
+I keep doing this because it is the cheapest experiment in the business and almost nobody runs it. You do not need a new product. You need to find the one sentence doing all the work and rewrite it.
+
+Full method in Nº 002.
+
+Filed.
+TTCAP:
+One element changed.
+
+The rest of the page is identical, including the price.
+
+Filed.
+SAY:
+ SHOT: hard cut between two versions of the same page or asset. Three cycles, faster each time.
+BEAT 2: the metric that moved.
+ LENGTH: 6-8s. Speed is the point.
+PAIN:
+Silent video. Text carries everything. Hook must land inside 1s.
+
+=== SLIDE dark ar:9/16 safe
+STAMP: N24 · @cyganov · verified.
+CAP:
+I built for a market that did not exist yet and called it being early. The bank statement recorded it as wrong, which is the only opinion that had money attached.
+
+There is no internal signal that separates early from wrong. None. You find out from outside, and you find out late.
+
+Comment EARLY for the two checks I use now. Filed.
+TTCAP:
+I built for a market that did not exist yet and called it being early.
+
+The bank statement recorded it as wrong, which is the only opinion that had money attached.
+
+Filed.
+SAY:
+ SHOT: scrolling through old files, dated folders, deck versions, then closing the laptop.
+BEAT 2: 'Not wasted.'
+BEAT 3: 'Just paid for in the most expensive currency I had.'
+ LENGTH: 10-13s.
+PAIN:
+Silent video. Text carries everything. Hook must land inside 1s.
+
+=== SLIDE dark ar:9/16 safe
+STAMP: N25 · @cyganov · verified.
+CAP:
+Every tool takes a one time decision and then bills you maintenance for life. The bill hides in onboarding, in debugging, in the meeting about the process.
+
+I run a deletion pass every quarter now. One tool, one ritual, one report. Nothing has ever broken.
+
+Delete one thing this week and watch.
+
+Filed.
+TTCAP:
+Every tool takes a one time decision and then bills you maintenance for life.
+
+The bill hides in onboarding, in debugging, in the meeting about the process.
+
+Filed.
+SAY:
+ SHOT: old photo of a crowded desk, cut to your current one, stripped down.
+BEAT 2: 'Removed, not added.'
+BEAT 3: 'Every quarter I delete one tool.'
+ LENGTH: 7-9s.
+PAIN:
+Silent video. Text carries everything. Hook must land inside 1s.
+
+=== SLIDE dark ar:9/16 safe
+STAMP: N26 · @cyganov · verified.
+CAP:
+Fourteen slides of mechanism for an audience that had not agreed the problem existed.
+
+Nobody buys infrastructure. They buy the thing they are scared of losing, and I spent a year explaining architecture to people waiting to hear about risk.
+
+The rewrite is in Nº 001, with what it cost.
+
+Comment EARLY. Filed.
+TTCAP:
+Fourteen slides of mechanism for an audience that had not agreed the problem existed.
+
+Nobody buys infrastructure.
+
+Filed.
+SAY:
+ SHOT: flipping fast through an old deck on screen, then landing on a single new slide.
+BEAT 2: 'Zero on what it prevented.'
+BEAT 3: 'I still have it.'
+ LENGTH: 9-11s.
+PAIN:
+Silent video. Text carries everything. Hook must land inside 1s.
+
+=== SLIDE dark ar:9/16 safe
+STAMP: N27 · @cyganov · verified.
+CAP:
+Twenty minutes. Not two hours.
+
+A stupid target cleared daily beats an impressive one cleared occasionally, and it is not close. Every system I built on ambition broke on the first bad week, and there is always a bad week.
+
+Comment STREAK and I will send the sheet I actually use.
+
+Filed.
+TTCAP:
+Twenty minutes.
+
+Not two hours.
+
+Filed.
+SAY:
+ SHOT: side by side of any skill, workspace, or file you have improved over 90 days. Cut between them.
+BEAT 2: 'Twenty minutes a day.'
+BEAT 3: 'That is the entire difference.'
+ LENGTH: 7-9s.
+PAIN:
+Silent video. Text carries everything. Hook must land inside 1s.
+
+=== SLIDE dark ar:9/16 safe
+STAMP: N28 · @cyganov · verified.
+CAP:
+You could not check. That is not a failure of attention, it is a missing layer.
+
+We built the flood and skipped the ark. Detection gets more expensive every year while a record kept once gets cheaper, and only one of those compounds in your favour.
+
+Nº 003 goes all the way in.
+
+Comment CONSENT. Filed.
+TTCAP:
+You could not check.
+
+That is not a failure of attention, it is a missing layer.
+
+Filed.
+SAY:
+ SHOT: your real photo cuts to the generated version. Then back. Then faster.
+BEAT 2: 'Which one did you trust?'
+BEAT 3: 'You had no way to check.'
+ LENGTH: 8-11s.
+PAIN:
+Silent video. Text carries everything. Hook must land inside 1s.
+
+=== SLIDE dark ar:9/16 safe
+STAMP: N29 · @cyganov · verified.
+CAP:
+Motivation has arrived on schedule exactly zero times in fifteen years.
+
+So I stopped negotiating with myself every morning and booked the hour instead. The first fortnight was genuinely worse output. Everything after that has been built inside that block.
+
+Comment STREAK for the one page system.
+
+Filed.
+TTCAP:
+Motivation has arrived on schedule exactly zero times in fifteen years.
+
+So I stopped negotiating with myself every morning and booked the hour instead.
+
+Filed.
+SAY:
+ SHOT: a chaotic calendar screen, then the same calendar with one blocked hour every morning.
+BEAT 2: 'The work got worse for two weeks.'
+BEAT 3: 'Then better for two years.'
+ LENGTH: 8-10s.
+PAIN:
+Silent video. Text carries everything. Hook must land inside 1s.
+
+=== SLIDE dark ar:9/16 safe
+STAMP: N30 · @cyganov · verified.
+CAP:
+I priced for the market I wanted. The one I actually had would have paid a fraction, and every signal was saying so from early on.
+
+I called it a positioning problem for eight months. Positioning is what founders call demand problems when they do not want to change the product.
+
+Comment EARLY for the full breakdown. Filed.
+TTCAP:
+I priced for the market I wanted.
+
+The one I actually had would have paid a fraction, and every signal was saying so from early on.
+
+Filed.
+SAY:
+ SHOT: an old invoice on screen, number blurred, next to a current one.
+BEAT 2: 'The market told me in month two.'
+BEAT 3: 'I argued until month eight.'
+ LENGTH: 8-11s.
+PAIN:
+Silent video. Text carries everything. Hook must land inside 1s.
+
+=== GROUP System
+
+=== SLIDE dark ar:9/16 safe
+STAMP: N31 · @cyganov · verified.
+CAP:
+Output lies daily. Some days genius, some days garbage, mostly luck in both directions.
+
+The count of days I showed up cannot be inflated and cannot be argued with. It is the only honest number in the whole system, and when it is real the others eventually follow it.
+
+Track one thing. That one.
+
+Comment STREAK. Filed.
+TTCAP:
+Output lies daily.
+
+Some days genius, some days garbage, mostly luck in both directions.
+
+Filed.
+SAY:
+ SHOT: you marking a physical streak sheet or calendar, close crop on the pen.
+BEAT 2: 'Not output.'
+BEAT 3: 'Days I showed up.'
+ LENGTH: 6-8s. Very simple, very tactile.
+PAIN:
+Silent video. Text carries everything. Hook must land inside 1s.
+
+=== SLIDE dark ar:9/16 safe
+STAMP: N32 · @cyganov · verified.
+CAP:
+A meeting converts motion into the feeling of motion. Everyone leaves tired with the decision moved to the follow up.
+
+I cut mine to two and replaced the rest with written decisions. Output went up, which I expected. Mood went up too, which I did not.
+
+Count your recurring hours tonight.
+
+Filed.
+TTCAP:
+A meeting converts motion into the feeling of motion.
+
+Everyone leaves tired with the decision moved to the follow up.
+
+Filed.
+SAY:
+ SHOT: your calendar, mostly empty, you scrolling through it slowly.
+BEAT 2: 'The rest is written.'
+BEAT 3: 'One page, deadline attached.'
+ LENGTH: 7-9s.
+PAIN:
+Silent video. Text carries everything. Hook must land inside 1s.
+
+=== SLIDE dark ar:9/16 safe
+STAMP: N33 · @cyganov · verified.
+CAP:
+Routines collapse under one client call. What survives is a single hour that is not available at any price.
+
+Everything I have shipped in two years came out of that hour. Everything before it came out of leftover evening energy, which is to say not much.
+
+Pick the hour. Defend it like revenue.
+
+Filed.
+TTCAP:
+Routines collapse under one client call.
+
+What survives is a single hour that is not available at any price.
+
+Filed.
+SAY:
+ SHOT: early light, you sitting down, phone face down, laptop opening. No talking.
+BEAT 2: 'To anyone.'
+BEAT 3: 'Including me.'
+ LENGTH: 8-11s.
+PAIN:
+Silent video. Text carries everything. Hook must land inside 1s.
+
+=== SLIDE dark ar:9/16 safe
+STAMP: N34 · @cyganov · verified.
+CAP:
+The same email written forty times is a job. Written once as a system it is leverage.
+
+Most people know this and almost nobody runs the audit, because repeating work feels safe and building the system feels like procrastination.
+
+Run it Sunday. Anything past three times gets automated, templated, or killed.
+
+Filed.
+TTCAP:
+The same email written forty times is a job.
+
+Written once as a system it is leverage.
+
+Filed.
+SAY:
+ SHOT: you building a template or automation on screen, then the repeated task disappearing.
+BEAT 2: 'Or templated.'
+BEAT 3: 'Never repeated a fourth.'
+ LENGTH: 8-11s.
+PAIN:
+Silent video. Text carries everything. Hook must land inside 1s.
+
+=== SLIDE dark ar:9/16 safe
+STAMP: N35 · @cyganov · verified.
+CAP:
+The strategy document says one thing. The calendar says forty hours of status meetings.
+
+Only one of those is real and it is not the one with the nice fonts.
+
+Print last week, highlight what actually served the plan, then adjust whichever one embarrasses you more. It will not be the calendar.
+
+Filed.
+TTCAP:
+The strategy document says one thing.
+
+The calendar says forty hours of status meetings.
+
+Filed.
+SAY:
+ SHOT: an actual printed calendar page, you highlighting a small portion of it.
+BEAT 2: 'The deck is decoration.'
+BEAT 3: 'The unhighlighted part is the truth.'
+ LENGTH: 8-10s.
+PAIN:
+Silent video. Text carries everything. Hook must land inside 1s.
+
+=== SLIDE dark ar:9/16 safe
+STAMP: N36 · @cyganov · verified.
+CAP:
+Stopping while it is going well is the trick nobody wants to hear. It leaves an open loop, which means tomorrow starts warm instead of cold.
+
+Every time I have pushed through to exhaustion I bought one great session and three bad days.
+
+Set the timer. Respect it in both directions.
+
+Filed.
+TTCAP:
+Stopping while it is going well is the trick nobody wants to hear.
+
+It leaves an open loop, which means tomorrow starts warm instead of cold.
+
+Filed.
+SAY:
+ SHOT: a physical timer starting, you working, timer hitting zero, you stopping mid task.
+BEAT 2: 'Stop even if it is going well.'
+BEAT 3: 'Especially then.'
+ LENGTH: 9-12s.
+PAIN:
+Silent video. Text carries everything. Hook must land inside 1s.
+
+=== SLIDE dark ar:9/16 safe
+STAMP: N37 · @cyganov · verified.
+CAP:
+I have tried the apps, the frameworks, the colour coded systems. Every one of them added a layer between me and the work.
+
+What survived is embarrassingly simple and I resisted it for a decade because it did not feel sophisticated enough to be the answer.
+
+Simple is not the same as easy.
+
+Filed.
+TTCAP:
+I have tried the apps, the frameworks, the colour coded systems.
+
+Every one of them added a layer between me and the work.
+
+Filed.
+SAY:
+ SHOT: closing every tab but one, phone into a drawer, timer on.
+BEAT 2: 'That is the entire productivity system.'
+BEAT 3: 'It took me ten years.'
+ LENGTH: 7-9s.
+PAIN:
+Silent video. Text carries everything. Hook must land inside 1s.
+
+=== SLIDE dark ar:9/16 safe
+STAMP: N38 · @cyganov · verified.
+CAP:
+One miss is life. Travel, illness, a fire somewhere. The system should absorb it without ceremony and without a makeup session.
+
+The second consecutive miss is the old pattern asking to come back wearing a reasonable excuse.
+
+This single rule has saved every streak I still have.
+
+Comment STREAK for the sheet. Filed.
+TTCAP:
+One miss is life.
+
+Travel, illness, a fire somewhere.
+
+Filed.
+SAY:
+ SHOT: two gaps marked on the streak sheet, you circling the second one hard.
+BEAT 2: 'The second miss is the emergency.'
+ LENGTH: 6-8s.
+PAIN:
+Silent video. Text carries everything. Hook must land inside 1s.
+
+=== SLIDE dark ar:9/16 safe
+STAMP: N39 · @cyganov · verified.
+CAP:
+Most content is built so it cannot be scored. Takes and predictions, safely vague, evaporating on schedule.
+
+A number and a date make a claim checkable, which is uncomfortable and which is exactly why it is worth doing. When I am wrong the receipt makes the lesson usable.
+
+Nº 001 through 005 are live.
+
+Filed.
+TTCAP:
+Most content is built so it cannot be scored.
+
+Takes and predictions, safely vague, evaporating on schedule.
+
+Filed.
+SAY:
+ SHOT: scrolling your own archive, file names with numbers and dates flying past.
+BEAT 2: 'And dated.'
+BEAT 3: 'So you can check me later.'
+ LENGTH: 7-10s.
+PAIN:
+Silent video. Text carries everything. Hook must land inside 1s.
+
+=== SLIDE dark ar:9/16 safe
+STAMP: N40 · @cyganov · verified.
+CAP:
+New landing page, new deck, new tagline. It feels like progress because it is work and work feels like progress.
+
+Demand has a sound. It is people chasing you, awkwardly, but chasing. Silence with better copy is still silence.
+
+I learned this at full price and Nº 001 has the receipts.
+
+Filed.
+TTCAP:
+New landing page, new deck, new tagline.
+
+It feels like progress because it is work and work feels like progress.
+
+Filed.
+SAY:
+ SHOT: version history on screen, v1 through v5 of the same page, clicking through fast.
+BEAT 2: 'If the words keep changing'
+BEAT 3: 'and the pipeline does not, the words were never the problem.'
+ LENGTH: 9-12s.
+PAIN:
+Silent video. Text carries everything. Hook must land inside 1s.
+
+=== GROUP Texture
+
+=== SLIDE dark ar:9/16 safe
+STAMP: N41 · @cyganov · verified.
+CAP:
+Solo is not a flex, it is a constraint, and constraints are the only reason anything got built on schedule.
+
+No team means no meetings about the meeting. It also means the first hour has to be protected or the whole week disappears into other people's priorities.
+
+Comment STREAK for the system that keeps it.
+
+Filed.
+TTCAP:
+Solo is not a flex, it is a constraint, and constraints are the only reason anything got built on schedule.
+
+No team means no meetings about the meeting.
+
+Filed.
+SAY:
+ SHOT: window, city, then pan down to the laptop. No face needed.
+BEAT 2: 'No team.'
+BEAT 3: 'No office.'
+BEAT 4: 'One rule about the first hour.'
+ LENGTH: 10-13s.
+PAIN:
+Silent video. Text carries everything. Hook must land inside 1s.
+
+=== SLIDE dark ar:9/16 safe
+STAMP: N42 · @cyganov · verified.
+CAP:
+Not true today. That is the point of saying it.
+
+The question worth sitting with is what you would check, and how, if it were. Right now the honest answer for most people is nothing, because the layer that would let you check does not exist yet.
+
+That is the layer I work on.
+
+Comment CONSENT. Filed.
+TTCAP:
+Not true today.
+
+That is the point of saying it.
+
+Filed.
+SAY:
+ SHOT: a busy street or crowd, then a text overlay landing on it. Hold.
+BEAT 2: 'Not true. Yet.'
+BEAT 3: 'Give it four years.'
+ LENGTH: 7-9s. The discomfort is the hook.
+PAIN:
+Silent video. Text carries everything. Hook must land inside 1s.
+
+=== SLIDE dark ar:9/16 safe
+STAMP: N43 · @cyganov · verified.
+CAP:
+For the record: I built synthetic faces before the word deepfake existed.
+
+Which means I know exactly how convincing they get, and how much better they are getting. That knowledge pointed one direction. The fakes win the arms race, so build the proof layer instead.
+
+Comment RECORD and I will send the one pager.
+
+Filed.
+TTCAP:
+For the record: I built synthetic faces before the word deepfake existed.
+
+Which means I know exactly how convincing they get, and how much better they are getting.
+
+Filed.
+SAY:
+ SHOT: opening a drive, scrolling through years of project folders, dates visible, fast.
+BEAT 2: 'HBO. Warner Bros. EA. PUBG.'
+BEAT 3: 'All of it fake faces.'
+ LENGTH: 10-14s.
+PAIN:
+Silent video. Text carries everything. Hook must land inside 1s.
+
+=== SLIDE dark ar:9/16 safe
+STAMP: N44 · @cyganov · verified.
+CAP:
+Every hard decision I have made in two years happened on this walk, not in front of a screen.
+
+The desk is for execution. The walk is for the question you have been avoiding, and it works because there is nothing to click.
+
+Put one in the calendar this week and take no phone.
+
+Filed.
+TTCAP:
+Every hard decision I have made in two years happened on this walk, not in front of a screen.
+
+The desk is for execution.
+
+Filed.
+SAY:
+ SHOT: POV walking, morning, same route. Simple and calm.
+BEAT 2: 'This is where the decisions get made.'
+BEAT 3: 'Not at the desk.'
+ LENGTH: 9-12s.
+PAIN:
+Silent video. Text carries everything. Hook must land inside 1s.
+
+=== SLIDE dark ar:9/16 safe
+STAMP: N45 · @cyganov · verified.
+CAP:
+Hour four has never once produced anything I kept. It produces the feeling of effort, which is a different product entirely.
+
+Now when it stops working I leave, and the answer usually arrives within an hour of not looking for it.
+
+This took me an unreasonable amount of time to accept.
+
+Filed.
+TTCAP:
+Hour four has never once produced anything I kept.
+
+It produces the feeling of effort, which is a different product entirely.
+
+Filed.
+SAY:
+ SHOT: you closing the laptop, standing up, leaving frame. Empty desk holds for two seconds.
+BEAT 2: 'Leave.'
+BEAT 3: 'The answer is never in the fourth hour.'
+ LENGTH: 7-9s.
+PAIN:
+Silent video. Text carries everything. Hook must land inside 1s.
+
+=== SLIDE dark ar:9/16 safe
+STAMP: N46 · @cyganov · verified.
+CAP:
+Every quarter I delete one tool and nothing has ever broken.
+
+Complexity takes a one time decision and bills maintenance forever, and the bill arrives as time rather than money, which is why nobody notices it.
+
+What is left after two years of deleting is short enough to fit in this video.
+
+Filed.
+TTCAP:
+Every quarter I delete one tool and nothing has ever broken.
+
+Complexity takes a one time decision and bills maintenance forever, and the bill arrives as time rather than money, which is why nobody notices it.
+
+Filed.
+SAY:
+ SHOT: fast cuts of every tool you actually use. One second each. No commentary.
+BEAT 2: 'That is all of it.'
+BEAT 3: 'Deleted the rest.'
+ LENGTH: 10-12s.
+PAIN:
+Silent video. Text carries everything. Hook must land inside 1s.
+
+=== SLIDE dark ar:9/16 safe
+STAMP: N47 · @cyganov · verified.
+CAP:
+Nobody posts this part, so everyone assumes it is not happening to them alone.
+
+The boring middle is where the results live, because it is where everyone else quit. I have stopped trusting excitement as a signal. Excitement is the entrance fee. Boredom tolerance is the moat.
+
+Stay bored longer than your category.
+
+Filed.
+TTCAP:
+Nobody posts this part, so everyone assumes it is not happening to them alone.
+
+The boring middle is where the results live, because it is where everyone else quit.
+
+Filed.
+SAY:
+ SHOT: the genuinely boring part of your work. Data cleanup, file renaming, admin. Unglamorous, honest.
+BEAT 2: 'This is ninety percent of it.'
+BEAT 3: 'The other ten percent is the highlight reel.'
+ LENGTH: 8-11s.
+PAIN:
+Silent video. Text carries everything. Hook must land inside 1s.
+
+=== SLIDE dark ar:9/16 safe
+STAMP: N48 · @cyganov · verified.
+CAP:
+The graveyard is full of right ideas. Right idea and wrong year, right idea and no runway, right idea one quarter before the market showed up.
+
+Being correct is maybe a third of it, and the cheapest third. Sequencing and staying alive are the expensive parts and nobody puts those on a pitch deck.
+
+Comment EARLY. Filed.
+TTCAP:
+The graveyard is full of right ideas.
+
+Right idea and wrong year, right idea and no runway, right idea one quarter before the market showed up.
+
+Filed.
+SAY:
+ SHOT: an old dated file or post on screen, the date clearly visible, then today's headline about the same topic.
+BEAT 2: 'Right idea.'
+BEAT 3: 'Wrong year.'
+BEAT 4: 'Same result as wrong.'
+ LENGTH: 9-12s.
+PAIN:
+Silent video. Text carries everything. Hook must land inside 1s.
+
+=== SLIDE dark ar:9/16 safe
+STAMP: N49 · @cyganov · verified.
+CAP:
+Platforms are testing account level AI labels right now. If that label lands before your disclosure, it reads as something you were hiding.
+
+If yours comes first it is just a standard you keep. Same fact, opposite meaning, and the order decides which one you get.
+
+Mine is one line and it is pinned.
+
+Filed.
+TTCAP:
+Platforms are testing account level AI labels right now.
+
+If that label lands before your disclosure, it reads as something you were hiding.
+
+Filed.
+SAY:
+ SHOT: you generating a cover, then holding up something physical and real. Cut between them.
+BEAT 2: 'I will always tell you which.'
+ LENGTH: 7-9s.
+PAIN:
+Silent video. Text carries everything. Hook must land inside 1s.
+
+=== SLIDE dark ar:9/16 safe
+STAMP: N50 · @cyganov · verified.
+CAP:
+The archive does not need an audience to be worth building. It needs a date and a number and someone who keeps showing up.
+
+The audience arrives later, addressed to whoever already has something worth reading. That order is not negotiable and everyone tries to negotiate it.
+
+Start the file this week.
+
+Filed.
+TTCAP:
+The archive does not need an audience to be worth building.
+
+It needs a date and a number and someone who keeps showing up.
+
+Filed.
+SAY:
+ SHOT: your archive folder, file count visible, scrolling. End on the newest one.
+BEAT 2: 'Nobody was reading.'
+BEAT 3: 'The archive did not care.'
+ LENGTH: 8-11s.
+PAIN:
+Silent video. Text carries everything. Hook must land inside 1s.

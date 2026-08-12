@@ -1,0 +1,132 @@
+NO: 001
+TITLE: Things I Got Wrong
+CAPTION:
+I built for a market that didn't exist yet. Three years early — which the bank statement records as wrong. Three calls I got wrong, and the one sentence that fixed all of them. Nº 001. New file every Monday. Filed.
+
+Send it to the founder who's "just early."
+DM:
+Trigger: someone comments “EARLY”
+
+Reply in comments (public, 1 line):
+Sent. — check your DMs.
+
+DM message 1 — deliver first, no friction:
+For the record: here’s the one-pager: the three calls I got wrong, what each cost, and the sentence that fixed them.
+[LINK]
+
+DM message 2 — send only after they reply:
+Out of curiosity — what are you building? I read every one of these.
+
+Then: answer like a person. No pitch in the first exchange. Ever.
+
+=== GROUP Hook :: Hook — stop, open the gap, hand them the shareable line (01–03)
+
+=== SLIDE dark hook
+EYEBROW: Things I Got Wrong
+H1: Three years early.
+H1: Still {wrong}.
+SUB: Being first is not the same
+SUB: as being {right}.
+PHOTO:
+ARROW:
+STAMP: 00:00:00:00 · Nº 001 · @cyganov · verified.
+CAP:
+For the record: this series is me auditing my own calls in public. Nº 001 is the one that cost the most.
+TTCAP:
+I built for a market that didn't exist yet.
+
+Three years early.
+
+Filed.
+#founders #startuplessons #business #buildinpublic
+
+=== SLIDE dark
+GHOST: EARLY
+EYEBROW: The trap
+H2: Being early feels
+H2: identical to
+H2: being {right}.
+BODY:
+There is no internal signal that separates the two. None. You find out from the outside, and you find out late.
+STAMP: Nº 001 · @cyganov
+CAP:
+Three investors told me the timing was off. I heard "the timing is brave." Same words, different ear.
+
+=== SLIDE dark
+H2BIG: Early is just
+H2BIG: wrong with
+H2BIG: {better excuses}.
+STAMP: Nº 001 · @cyganov
+CAP:
+This is the screenshot slide. It goes to the founder who says "the market isn't ready."
+
+=== GROUP Body :: Body — evidence: three moves, the number, the turn (04–08)
+
+=== SLIDE dark pos:top
+INDEX: Wrong 01
+RULE:
+H2: I thought the tech
+H2: would sell itself.
+BODY:
+Nobody buys infrastructure. They buy the thing they are scared of losing. I spent a year explaining how it worked to people who needed to hear what it prevented.
+STAMP: Nº 001 · @cyganov
+CAP:
+The deck had fourteen slides on how it worked. Zero on what it prevented. I still have it.
+
+=== SLIDE dark pos:top
+INDEX: Wrong 02
+RULE:
+H2: I priced for the
+H2: market I wanted.
+BODY:
+The market I actually had would have paid a tenth. I called it a positioning problem for eight months. It was a demand problem the whole time.
+STAMP: Nº 001 · @cyganov
+CAP:
+A tenth. I heard the real number in month eight and argued with it.
+
+=== SLIDE lime pos:top
+INDEX: Wrong 03
+RULE:
+H2: I scaled the team
+H2: before the reason.
+BODY:
+Every person I added made the pivot slower. Speed was the only real asset I had and I traded it for the appearance of a company.
+SOFT: Save this one.
+STAMP: Nº 001 · @cyganov
+CAP:
+Save this one. It's the mistake that looks like progress while it's happening.
+
+=== SLIDE dark
+INDEX: Months building for nobody
+STAT: 18
+BODY:
+Not wasted. Just paid for in the most expensive currency I had.
+STAMP: Nº 001 · @cyganov
+CAP:
+The real number. I counted twice, hoping the second count would come back smaller.
+
+=== SLIDE dark pos:top
+INDEX: What changed
+RULE:
+H2: I stopped selling
+H2: the future. I sold
+H2: the {deadline}.
+BODY:
+Regulation handed people a date. A date makes a budget. The product never changed. The sentence in front of it did. Your market has a date too. Find it.
+STAMP: Nº 001 · @cyganov
+CAP:
+The product on the day it started selling was the product from the day it didn't.
+
+=== GROUP CTA :: CTA — route the share, then the follow (09)
+
+=== SLIDE dark hook pos:mid
+EYEBROW: Things I Got Wrong
+H2SM: A new one
+H2SM: every Monday.
+KW: Comment “EARLY”
+KWNOTE:
+I’ll send you the one-pager: the three calls I got wrong, what each cost, and the sentence that fixed them.
+CTA2: Send this to the founder who's early · Follow @cyganov
+STAMP: 00:00:00:00 · Nº 001 · @cyganov · verified.
+CAP:
+Next Monday: what actually sells. Comment "EARLY" and I’ll send the one-pager. New file every Monday. Filed.

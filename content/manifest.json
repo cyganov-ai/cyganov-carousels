@@ -1,0 +1,49 @@
+{
+ "generated": "2026-08-12",
+ "batches": [
+  {
+   "dir": "content/batch_2026-08-12_two-week-sprint",
+   "label": "2026-08-12_two-week-sprint",
+   "posts": [
+    "01_006_ai-is-a-brush.md",
+    "02_007_hbo-paid-me-once.md",
+    "03_008_steal-my-content-machine.md",
+    "04_009_early-is-a-cost.md",
+    "05_010_i-tested-my-own-sleep.md",
+    "06_011_your-browser-knows.md",
+    "07_012_i-use-comment-bait.md",
+    "08_013_detection-lost.md",
+    "09_014_your-brain-deletes.md",
+    "10_015_plaster-heads.md",
+    "11_016_busy-is-expensive.md",
+    "12_017_agents-take-excuses.md",
+    "13_018_the-pattern-showed.md",
+    "14_019_fourteen-days-public.md"
+   ],
+   "tex": {
+    "dark": "content/assets/bg-dark-default.jpg",
+    "lime": "content/assets/bg-lime-default.jpg"
+   }
+  },
+  {
+   "dir": "content/batch_2026-08-10_chain-of-custody",
+   "label": "2026-08-10_chain-of-custody",
+   "posts": [
+    "01_000_for-the-record.txt",
+    "02_001_things-i-got-wrong.txt",
+    "03_002_what-actually-sells.txt",
+    "04_003_the-future-early.txt",
+    "05_004_trained-eye.txt",
+    "06_005_rules-that-build-empires.txt",
+    "07_SIL_silent-video-50.txt",
+    "08_APH_statics-100.txt",
+    "09_VID_video-bank-20.txt",
+    "10_RS_reels-statics.txt"
+   ],
+   "tex": {
+    "dark": "content/assets/bg-dark-default.jpg",
+    "lime": "content/assets/bg-lime-default.jpg"
+   }
+  }
+ ]
+}

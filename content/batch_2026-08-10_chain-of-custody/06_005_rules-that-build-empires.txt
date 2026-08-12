@@ -1,0 +1,132 @@
+NO: 005
+TITLE: Rules That Build Empires
+CAPTION:
+Discipline beats motivation. One shows up, one doesn't. The three rules I run instead of waiting to feel like it. Nº 005. New file every Monday. Filed.
+
+Send it to whoever needs to start today.
+DM:
+Trigger: someone comments “STREAK”
+
+Reply in comments (public, 1 line):
+Sent. — check your DMs.
+
+DM message 1 — deliver first, no friction:
+For the record: here’s the one-page system: the bar, the slot, the streak sheet.
+[LINK]
+
+DM message 2 — send only after they reply:
+Out of curiosity — what are you building? I read every one of these.
+
+Then: answer like a person. No pitch in the first exchange. Ever.
+
+=== GROUP Hook :: Hook — stop, open the gap, hand them the shareable line (01–03)
+
+=== SLIDE dark hook
+EYEBROW: Rules That Build Empires
+H1: Discipline beats
+H1: {motivation}.
+SUB: One shows up.
+SUB: One {doesn't}.
+PHOTO:
+ARROW:
+STAMP: 00:00:00:00 · Nº 005 · @cyganov · verified.
+CAP:
+For the record: I've built on motivation twice. It ended the same way both times.
+TTCAP:
+Discipline beats motivation.
+
+One shows up, one doesn't.
+
+Filed.
+#discipline #productivity #founders #habits
+
+=== SLIDE dark
+GHOST: RULE
+EYEBROW: The problem
+H2: Motivation is
+H2: a feeling. You
+H2: cannot {schedule} it.
+BODY:
+Every system built on it fails the first bad week. And there is always a bad week.
+STAMP: Nº 005 · @cyganov
+CAP:
+Bad weeks aren't the exception you plan around. They're the terrain you plan on.
+
+=== SLIDE dark
+H2BIG: Motivation gets you
+H2BIG: started. It has never
+H2BIG: once {finished} anything.
+STAMP: Nº 005 · @cyganov
+CAP:
+This is the screenshot slide. It goes to the friend who's "waiting for the right headspace."
+
+=== GROUP Body :: Body — evidence: three moves, the number, the turn (04–08)
+
+=== SLIDE dark pos:top
+INDEX: Rule 01
+RULE:
+H2: Lower the bar
+H2: until it's stupid.
+BODY:
+Twenty minutes, not two hours. A stupid bar cleared daily beats a serious one cleared occasionally, and it is not close.
+STAMP: Nº 005 · @cyganov
+CAP:
+Twenty minutes cleared daily built more than any heroic weekend I've ever pulled.
+
+=== SLIDE dark pos:top
+INDEX: Rule 02
+RULE:
+H2: Decide once,
+H2: not every day.
+BODY:
+Same time, same place, no negotiation. Every decision you make about whether to start is energy that was supposed to go into the work.
+STAMP: Nº 005 · @cyganov
+CAP:
+The decision to start is the most expensive decision of the day. Make it once, annually.
+
+=== SLIDE lime pos:top
+INDEX: Rule 03
+RULE:
+H2: Track the streak,
+H2: not the output.
+BODY:
+Output is mostly luck on any given day. Showing up is the only variable you actually hold, so measure that one.
+SOFT: Save this one.
+STAMP: Nº 005 · @cyganov
+CAP:
+Save this one. The streak is the only metric that can't lie to you.
+
+=== SLIDE dark
+INDEX: Days motivation arrived on schedule
+STAT: 0
+BODY:
+In fifteen years of building things. Not once, not for anyone I have worked with.
+STAMP: Nº 005 · @cyganov
+CAP:
+The real number is zero. Fifteen years. Zero scheduled arrivals.
+
+=== SLIDE dark pos:top
+INDEX: What changed
+RULE:
+H2: I stopped waiting
+H2: to feel like it.
+H2: I {booked} it.
+BODY:
+Same calendar slot every morning. The work got worse for two weeks and better for the two years after. Book yours before you close this app.
+STAMP: Nº 005 · @cyganov
+CAP:
+The calendar slot did what willpower couldn't: it removed the conversation.
+
+=== GROUP CTA :: CTA — route the share, then the follow (09)
+
+=== SLIDE dark hook pos:mid
+EYEBROW: Rules That Build Empires
+H2SM: A new one
+H2SM: every Monday.
+KW: Comment “STREAK”
+KWNOTE:
+I’ll send you the one-page system: the bar, the slot, the streak sheet.
+CTA2: Send this to whoever needs to start today · Follow @cyganov
+STAMP: 00:00:00:00 · Nº 005 · @cyganov · verified.
+CAP:
+Back to Nº 001 if you're new. Comment "STREAK" and I’ll send the one-pager. New file every Monday. Filed.

@@ -1,0 +1,132 @@
+NO: 003
+TITLE: The Future, Early
+CAPTION:
+Your face is already a dataset. Nobody asked. Nobody had to — yet. Where likeness goes next, in nine slides. Nº 003. New file every Monday. Filed.
+
+Send it to someone whose face is online. So: everyone.
+DM:
+Trigger: someone comments “CONSENT”
+
+Reply in comments (public, 1 line):
+Sent. — check your DMs.
+
+DM message 1 — deliver first, no friction:
+For the record: here’s the one-page map of where likeness rights are heading and what to do before they land.
+[LINK]
+
+DM message 2 — send only after they reply:
+Out of curiosity — what are you building? I read every one of these.
+
+Then: answer like a person. No pitch in the first exchange. Ever.
+
+=== GROUP Hook :: Hook — stop, open the gap, hand them the shareable line (01–03)
+
+=== SLIDE dark hook
+EYEBROW: The Future, Early
+H1: Your face is
+H1: {already} a dataset.
+SUB: Nobody asked you.
+SUB: Nobody had to.
+PHOTO:
+ARROW:
+STAMP: 00:00:00:00 · Nº 003 · @cyganov · verified.
+CAP:
+For the record: this isn't fear content. It's a map of where likeness is going while nobody's watching.
+TTCAP:
+Your face is already a dataset.
+
+Nobody asked.
+
+Filed.
+#ai #deepfake #aiethics #tech
+
+=== SLIDE dark
+GHOST: FACE
+EYEBROW: The shift
+H2: Likeness stopped
+H2: being a photo.
+H2: It became {data}.
+BODY:
+A photograph was a record of you. A model is a function that can produce you. The law was written for the first one.
+STAMP: Nº 003 · @cyganov
+CAP:
+A photo of you is history. A model of you is a capability. Laws written for the first can't hold the second.
+
+=== SLIDE dark
+H2BIG: Consent used to be
+H2BIG: a signature.
+H2BIG: Now it's {infrastructure}.
+STAMP: Nº 003 · @cyganov
+CAP:
+This is the screenshot slide. It goes to the friend who says "I have nothing to hide."
+
+=== GROUP Body :: Body — evidence: three moves, the number, the turn (04–08)
+
+=== SLIDE dark pos:top
+INDEX: Shift 01
+RULE:
+H2: Provenance beats
+H2: detection.
+BODY:
+Detecting a fake is an arms race you lose slowly. Proving an original is a record you keep once. Only one of those gets cheaper over time.
+STAMP: Nº 003 · @cyganov
+CAP:
+Detection gets more expensive every year. A record gets cheaper. That asymmetry decides the whole market.
+
+=== SLIDE dark pos:top
+INDEX: Shift 02
+RULE:
+H2: The scarce thing
+H2: is permission.
+BODY:
+Generation is nearly free and getting freer. What stays expensive is the right to use a specific face, voice or body. That is the asset.
+STAMP: Nº 003 · @cyganov
+CAP:
+Generation is a commodity now. Permission is the last thing that can't be copied.
+
+=== SLIDE lime pos:top
+INDEX: Shift 03
+RULE:
+H2: Every likeness
+H2: needs a ledger.
+BODY:
+Not because anyone wants more paperwork. Because the first serious lawsuit will ask who agreed to what, and the answer has to exist before the question.
+SOFT: Save this one.
+STAMP: Nº 003 · @cyganov
+CAP:
+Save this one. "Who agreed to what" is the first question every court will ask. The answer should exist before they do.
+
+=== SLIDE dark
+INDEX: People who asked your permission
+STAT: 0
+BODY:
+That is not an accusation. It is the current default, and defaults are the only thing worth changing.
+STAMP: Nº 003 · @cyganov
+CAP:
+The real number is zero, and it stays zero until consent is infrastructure instead of a checkbox.
+
+=== SLIDE dark pos:top
+INDEX: What changed
+RULE:
+H2: We stopped asking
+H2: who made it.
+H2: We ask who {agreed}.
+BODY:
+That single question reorders the whole stack. Detection becomes optional. The record becomes the product. Ask it about the last thing you shipped.
+STAMP: Nº 003 · @cyganov
+CAP:
+One question — who agreed? — turns a deepfake problem into a records problem. Records are solvable.
+
+=== GROUP CTA :: CTA — route the share, then the follow (09)
+
+=== SLIDE dark hook pos:mid
+EYEBROW: The Future, Early
+H2SM: A new one
+H2SM: every Monday.
+KW: Comment “CONSENT”
+KWNOTE:
+I’ll send you the one-page map of where likeness rights are heading and what to do before they land.
+CTA2: Send this to someone whose face is online · Follow @cyganov
+STAMP: 00:00:00:00 · Nº 003 · @cyganov · verified.
+CAP:
+Next Monday: trained eye. Comment "CONSENT" and I’ll send the one-pager. New file every Monday. Filed.
