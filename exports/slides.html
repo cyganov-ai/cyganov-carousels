@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Cyganov Slides — exported</title>
+<style>
+:root{--ink:#0B0B0C;--bone:#EDEBE4;--lime:#C8F02E;--mono:ui-monospace,'SF Mono',Menlo,monospace}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#111112;color:var(--bone);font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;
+  padding:calc(14px + env(safe-area-inset-top)) 14px calc(40px + env(safe-area-inset-bottom))}
+h1{font-family:var(--mono);font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--lime);margin-bottom:6px}
+.sub{font-family:var(--mono);font-size:10.5px;letter-spacing:.1em;color:rgba(237,235,228,.45);margin-bottom:18px;line-height:1.7}
+.bsel{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:16px}
+.bsel button{font-family:var(--mono);font-size:10px;letter-spacing:.12em;text-transform:uppercase;background:none;
+  color:var(--bone);border:1px solid rgba(237,235,228,.25);padding:9px 12px;cursor:pointer;min-height:38px}
+.bsel button.on{background:var(--lime);color:var(--ink);border-color:var(--lime)}
+.post{margin-bottom:26px}
+.phead{display:flex;align-items:baseline;gap:10px;margin-bottom:8px;flex-wrap:wrap}
+.phead b{font-size:15px;font-weight:700}
+.phead span{font-family:var(--mono);font-size:10px;letter-spacing:.14em;color:var(--lime)}
+.phead i{font-family:var(--mono);font-size:10px;color:rgba(237,235,228,.4);font-style:normal;margin-left:auto}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(104px,1fr));gap:6px}
+.grid a{display:block;position:relative;border:1px solid rgba(237,235,228,.12)}
+.grid img{width:100%;aspect-ratio:4/5;object-fit:cover;display:block}
+.grid em{position:absolute;left:0;bottom:0;background:rgba(11,11,12,.8);color:var(--bone);font-family:var(--mono);
+  font-size:9px;font-style:normal;padding:2px 5px;letter-spacing:.08em}
+footer{font-family:var(--mono);font-size:10px;color:rgba(237,235,228,.35);margin-top:30px;line-height:1.9}
+</style>
+</head>
+<body>
+<h1>Cyganov slides — every exported frame</h1>
+<div class="sub">1080 × 1350, ready to post. Tap a slide to open it full size, then press and hold to save to your camera roll.</div>
+<div class="bsel" id="bsel"></div>
+<div id="list"></div>
+<footer id="foot"></footer>
+<script>
+const BASE=location.pathname.replace(/[^/]*$/,'');
+let data=null, cur=0;
+function render(){
+  const b=data.batches[cur];
+  document.getElementById('list').innerHTML=b.posts.map(p=>
+    '<div class="post"><div class="phead"><span>Nº '+p.no+'</span><b>'+p.title+'</b><i>'+p.slides.length+' slides</i></div>'
+    +'<div class="grid">'+p.slides.map((f,i)=>{
+      const u=BASE+b.batch+'/'+p.dir+'/'+f;
+      return '<a href="'+u+'" target="_blank" rel="noopener"><img loading="lazy" src="'+u+'"><em>'+String(i+1).padStart(2,'0')+'</em></a>';
+    }).join('')+'</div></div>').join('');
+  [...document.querySelectorAll('#bsel button')].forEach((x,i)=>x.classList.toggle('on',i===cur));
+}
+fetch(BASE+'index.json',{cache:'no-store'}).then(r=>r.json()).then(j=>{
+  data=j;
+  document.getElementById('bsel').innerHTML=j.batches.map((b,i)=>'<button data-i="'+i+'">'+b.label+'</button>').join('');
+  [...document.querySelectorAll('#bsel button')].forEach(x=>x.onclick=()=>{cur=+x.dataset.i;render();window.scrollTo(0,0)});
+  document.getElementById('foot').textContent=
+    j.batches.reduce((n,b)=>n+b.posts.reduce((m,p)=>m+p.slides.length,0),0)+' slides · generated '+j.generated;
+  render();
+}).catch(e=>{document.getElementById('list').innerHTML='<div class="sub">index.json not reachable — open this page from the published site, not from a file.</div>'});
+</script>
+</body>
+</html>

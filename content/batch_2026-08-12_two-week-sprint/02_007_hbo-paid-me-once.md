@@ -17,7 +17,7 @@ DM 2 (after they reply): What do you sell, and what is the rate you are afraid t
 === GROUP Hook :: Hook — the proof story opens (01–02)
 
 === SLIDE dark hook
-PHOTO:
+PHOTO: https://firebasestorage.googleapis.com/v0/b/content-forge-lo4gc.firebasestorage.app/o/users%2FA426mSG5N2ZSze8IHPxUkwd5Ym43%2Fcharacters%2FJS227GYlnIf3rLkgvPFz%2Fhistory%2F67e7a4d7-7b79-4704-936a-e9d498656874%2Fcombined.png?alt=media&token=ead43e30-b005-43f5-abd0-6ab0efa95551
 EYEBROW: For The Record
 H1: HBO PAID ME ONCE.
 H1: THE LESSON PAYS ME {MONTHLY}.

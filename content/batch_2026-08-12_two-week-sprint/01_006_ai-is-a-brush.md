@@ -19,7 +19,7 @@ DM 2 (only after they reply): What are you making with AI right now? I read ever
 === GROUP Hook :: Hook — the argument opens (01–03)
 
 === SLIDE dark hook
-PHOTO:
+PHOTO: https://firebasestorage.googleapis.com/v0/b/content-forge-lo4gc.firebasestorage.app/o/users%2FA426mSG5N2ZSze8IHPxUkwd5Ym43%2Fcharacters%2FJS227GYlnIf3rLkgvPFz%2Fhistory%2Fe23f5167-50e9-4bd6-be44-e85afb009566%2Fcombined.png?alt=media&token=46195f41-abda-43d1-a707-34244d0a8fda
 EYEBROW: The Argument
 H1: AI IS A BRUSH,
 H1: NOT A {PAINTER}.

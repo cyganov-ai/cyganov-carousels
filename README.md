@@ -2,25 +2,20 @@
 
 The carousel system, on a URL. Open it from any phone, anywhere, with nothing running on the laptop.
 
-**Live URL after setup:** `https://<your-github-username>.github.io/cyganov-carousels/`
+**Live:** https://cyganov-ai.github.io/cyganov-carousels/
 
-## One-time setup (about 3 minutes, no terminal)
+## Publishing
 
-1. Go to **github.com → New repository**. Name it `cyganov-carousels`. Public. Do **not** add a README (this folder has one). Create.
-2. On the empty repo page click **uploading an existing file**, then drag the **contents of this folder** in — `index.html`, the `content` folder, `.nojekyll`, `README.md`. Commit.
-3. **Settings → Pages → Source: Deploy from a branch → Branch: `main` / `(root)` → Save.**
-4. Wait about a minute, then open `https://<username>.github.io/cyganov-carousels/` on your phone. Add it to the home screen — it behaves like an app.
+Double-click **`PUBLISH-CAROUSELS.command`** in the project folder and press Enter. It commits, pushes to
+`github.com/cyganov-ai/cyganov-carousels`, turns Pages on if the GitHub CLI is installed, and opens the site.
 
-Terminal alternative, if you prefer:
+Live at:
 
-```bash
-cd <this folder>
-git init && git add -A && git commit -m "Cyganov carousels"
-git branch -M main
-git remote add origin https://github.com/<username>/cyganov-carousels.git
-git push -u origin main
-# then enable Pages in Settings as in step 3
-```
+- **https://cyganov-ai.github.io/cyganov-carousels/** — the viewer
+- **https://cyganov-ai.github.io/cyganov-carousels/exports/slides.html** — every slide, phone gallery
+
+If the push is refused, the Mac has no saved GitHub credentials: either `brew install gh && gh auth login`
+once and run it again, or use **Add file → Upload files** on the repo page and drag the folder contents in.
 
 ## How it works
 
@@ -28,14 +23,30 @@ git push -u origin main
 
 ```
 index.html                  the viewer (design system, never changes for content)
-content/manifest.json       list of batches → post files → paper textures
-content/batch_YYYY-MM-DD…/  one .md file per carousel
+content/manifest.json       list of batches → post files → photos → paper textures
+content/batch_YYYY-MM-DD…/  one .md file per carousel, plus any slide images
 content/assets/             default paper textures
 ```
 
 **Adding carousels = adding files.** Drop new `.md` post files into a batch folder (or a new `batch_…` folder), add them to `manifest.json`, commit. Hit **Refresh** in the viewer — the new posts are there. The HTML is never touched.
 
+## Slide images
+
+A post's hook slide can carry a photo three ways:
+
+- `PHOTO:` alone — an empty slot you drag an image onto in the desktop viewer
+- `PHOTO: file.png` — an image sitting in the same batch folder (add it to `photos` in the manifest)
+- `PHOTO: https://…` — a remote image, e.g. an AIGE generation; it is copied into the page automatically so PNG export still works
+
 The post format is documented in `funnel-os/03-production/FORMAT.md` in the main project.
+
+## Every slide as an image
+
+`exports/` holds all 337 slides rendered at 1080 × 1350, organised `exports/<batch>/<Nº>_<post>/01.jpg …`.
+
+On the published site, **`/exports/slides.html`** is a phone gallery: pick a batch, tap a slide to open it full size, press and hold to save it to your camera roll. The hosted viewer links to it with the **All slides ▸** button.
+
+To re-export after content changes, ask Claude — it renders them straight from the same `.md` files.
 
 ## What works on the phone
 

@@ -1,0 +1,522 @@
+{
+ "generated": "2026-08-13",
+ "batches": [
+  {
+   "batch": "batch_2026-08-12_two-week-sprint",
+   "label": "2026-08-12_two-week-sprint",
+   "posts": [
+    {
+     "dir": "006_ai-is-a-brush",
+     "no": "006",
+     "title": "AI Is A Brush",
+     "slides": [
+      "slides/01.jpg",
+      "slides/02.jpg",
+      "slides/03.jpg",
+      "slides/04.jpg",
+      "slides/05.jpg",
+      "slides/06.jpg",
+      "slides/07.jpg"
+     ]
+    },
+    {
+     "dir": "007_hbo-paid-me-once",
+     "no": "007",
+     "title": "HBO Paid Me Once",
+     "slides": [
+      "slides/01.jpg",
+      "slides/02.jpg",
+      "slides/03.jpg",
+      "slides/04.jpg",
+      "slides/05.jpg",
+      "slides/06.jpg",
+      "slides/07.jpg"
+     ]
+    },
+    {
+     "dir": "008_steal-my-machine",
+     "no": "008",
+     "title": "Steal My Machine",
+     "slides": [
+      "slides/01.jpg",
+      "slides/02.jpg",
+      "slides/03.jpg",
+      "slides/04.jpg",
+      "slides/05.jpg",
+      "slides/06.jpg",
+      "slides/07.jpg"
+     ]
+    },
+    {
+     "dir": "009_early-is-a-cost",
+     "no": "009",
+     "title": "Early Is A Cost",
+     "slides": [
+      "slides/01.jpg",
+      "slides/02.jpg",
+      "slides/03.jpg",
+      "slides/04.jpg",
+      "slides/05.jpg",
+      "slides/06.jpg",
+      "slides/07.jpg"
+     ]
+    },
+    {
+     "dir": "010_90-nights-of-data",
+     "no": "010",
+     "title": "90 Nights Of Data",
+     "slides": [
+      "slides/01.jpg",
+      "slides/02.jpg",
+      "slides/03.jpg",
+      "slides/04.jpg",
+      "slides/05.jpg",
+      "slides/06.jpg",
+      "slides/07.jpg"
+     ]
+    },
+    {
+     "dir": "011_your-browser-knows",
+     "no": "011",
+     "title": "Your Browser Knows",
+     "slides": [
+      "slides/01.jpg",
+      "slides/02.jpg",
+      "slides/03.jpg",
+      "slides/04.jpg",
+      "slides/05.jpg",
+      "slides/06.jpg",
+      "slides/07.jpg"
+     ]
+    },
+    {
+     "dir": "012_i-use-comment-bait",
+     "no": "012",
+     "title": "I Use Comment Bait",
+     "slides": [
+      "slides/01.jpg",
+      "slides/02.jpg",
+      "slides/03.jpg",
+      "slides/04.jpg",
+      "slides/05.jpg",
+      "slides/06.jpg",
+      "slides/07.jpg"
+     ]
+    },
+    {
+     "dir": "013_detection-lost",
+     "no": "013",
+     "title": "Detection Lost",
+     "slides": [
+      "slides/01.jpg",
+      "slides/02.jpg",
+      "slides/03.jpg",
+      "slides/04.jpg",
+      "slides/05.jpg",
+      "slides/06.jpg",
+      "slides/07.jpg"
+     ]
+    },
+    {
+     "dir": "014_your-brain-deletes",
+     "no": "014",
+     "title": "Your Brain Deletes",
+     "slides": [
+      "slides/01.jpg",
+      "slides/02.jpg",
+      "slides/03.jpg",
+      "slides/04.jpg",
+      "slides/05.jpg",
+      "slides/06.jpg",
+      "slides/07.jpg"
+     ]
+    },
+    {
+     "dir": "015_plaster-heads",
+     "no": "015",
+     "title": "Plaster Heads",
+     "slides": [
+      "slides/01.jpg",
+      "slides/02.jpg",
+      "slides/03.jpg",
+      "slides/04.jpg",
+      "slides/05.jpg",
+      "slides/06.jpg",
+      "slides/07.jpg"
+     ]
+    },
+    {
+     "dir": "016_busy-is-expensive",
+     "no": "016",
+     "title": "Busy Is Expensive",
+     "slides": [
+      "slides/01.jpg",
+      "slides/02.jpg",
+      "slides/03.jpg",
+      "slides/04.jpg",
+      "slides/05.jpg",
+      "slides/06.jpg",
+      "slides/07.jpg"
+     ]
+    },
+    {
+     "dir": "017_agents-take-excuses",
+     "no": "017",
+     "title": "Agents Take Excuses",
+     "slides": [
+      "slides/01.jpg",
+      "slides/02.jpg",
+      "slides/03.jpg",
+      "slides/04.jpg",
+      "slides/05.jpg",
+      "slides/06.jpg",
+      "slides/07.jpg"
+     ]
+    },
+    {
+     "dir": "018_the-pattern-showed",
+     "no": "018",
+     "title": "The Pattern Showed",
+     "slides": [
+      "slides/01.jpg",
+      "slides/02.jpg",
+      "slides/03.jpg",
+      "slides/04.jpg",
+      "slides/05.jpg",
+      "slides/06.jpg",
+      "slides/07.jpg"
+     ]
+    },
+    {
+     "dir": "019_14-days-public",
+     "no": "019",
+     "title": "14 Days, Public",
+     "slides": [
+      "slides/01.jpg",
+      "slides/02.jpg",
+      "slides/03.jpg",
+      "slides/04.jpg",
+      "slides/05.jpg",
+      "slides/06.jpg",
+      "slides/07.jpg"
+     ]
+    }
+   ]
+  },
+  {
+   "batch": "batch_2026-08-10_chain-of-custody",
+   "label": "2026-08-10_chain-of-custody",
+   "posts": [
+    {
+     "dir": "000_for-the-record",
+     "no": "000",
+     "title": "For The Record",
+     "slides": [
+      "slides/01.jpg",
+      "slides/02.jpg",
+      "slides/03.jpg",
+      "slides/04.jpg",
+      "slides/05.jpg",
+      "slides/06.jpg",
+      "slides/07.jpg",
+      "slides/08.jpg",
+      "slides/09.jpg"
+     ]
+    },
+    {
+     "dir": "001_things-i-got-wrong",
+     "no": "001",
+     "title": "Things I Got Wrong",
+     "slides": [
+      "slides/01.jpg",
+      "slides/02.jpg",
+      "slides/03.jpg",
+      "slides/04.jpg",
+      "slides/05.jpg",
+      "slides/06.jpg",
+      "slides/07.jpg",
+      "slides/08.jpg",
+      "slides/09.jpg"
+     ]
+    },
+    {
+     "dir": "002_what-actually-sells",
+     "no": "002",
+     "title": "What Actually Sells",
+     "slides": [
+      "slides/01.jpg",
+      "slides/02.jpg",
+      "slides/03.jpg",
+      "slides/04.jpg",
+      "slides/05.jpg",
+      "slides/06.jpg",
+      "slides/07.jpg",
+      "slides/08.jpg",
+      "slides/09.jpg"
+     ]
+    },
+    {
+     "dir": "003_the-future-early",
+     "no": "003",
+     "title": "The Future, Early",
+     "slides": [
+      "slides/01.jpg",
+      "slides/02.jpg",
+      "slides/03.jpg",
+      "slides/04.jpg",
+      "slides/05.jpg",
+      "slides/06.jpg",
+      "slides/07.jpg",
+      "slides/08.jpg",
+      "slides/09.jpg"
+     ]
+    },
+    {
+     "dir": "004_trained-eye",
+     "no": "004",
+     "title": "Trained Eye",
+     "slides": [
+      "slides/01.jpg",
+      "slides/02.jpg",
+      "slides/03.jpg",
+      "slides/04.jpg",
+      "slides/05.jpg",
+      "slides/06.jpg",
+      "slides/07.jpg",
+      "slides/08.jpg",
+      "slides/09.jpg"
+     ]
+    },
+    {
+     "dir": "005_rules-that-build-empires",
+     "no": "005",
+     "title": "Rules That Build Empires",
+     "slides": [
+      "slides/01.jpg",
+      "slides/02.jpg",
+      "slides/03.jpg",
+      "slides/04.jpg",
+      "slides/05.jpg",
+      "slides/06.jpg",
+      "slides/07.jpg",
+      "slides/08.jpg",
+      "slides/09.jpg"
+     ]
+    },
+    {
+     "dir": "APH_statics-100",
+     "no": "APH",
+     "title": "Statics \u00b7 100",
+     "slides": [
+      "slides/01.jpg",
+      "slides/02.jpg",
+      "slides/03.jpg",
+      "slides/04.jpg",
+      "slides/05.jpg",
+      "slides/06.jpg",
+      "slides/07.jpg",
+      "slides/08.jpg",
+      "slides/09.jpg",
+      "slides/10.jpg",
+      "slides/100.jpg",
+      "slides/11.jpg",
+      "slides/12.jpg",
+      "slides/13.jpg",
+      "slides/14.jpg",
+      "slides/15.jpg",
+      "slides/16.jpg",
+      "slides/17.jpg",
+      "slides/18.jpg",
+      "slides/19.jpg",
+      "slides/20.jpg",
+      "slides/21.jpg",
+      "slides/22.jpg",
+      "slides/23.jpg",
+      "slides/24.jpg",
+      "slides/25.jpg",
+      "slides/26.jpg",
+      "slides/27.jpg",
+      "slides/28.jpg",
+      "slides/29.jpg",
+      "slides/30.jpg",
+      "slides/31.jpg",
+      "slides/32.jpg",
+      "slides/33.jpg",
+      "slides/34.jpg",
+      "slides/35.jpg",
+      "slides/36.jpg",
+      "slides/37.jpg",
+      "slides/38.jpg",
+      "slides/39.jpg",
+      "slides/40.jpg",
+      "slides/41.jpg",
+      "slides/42.jpg",
+      "slides/43.jpg",
+      "slides/44.jpg",
+      "slides/45.jpg",
+      "slides/46.jpg",
+      "slides/47.jpg",
+      "slides/48.jpg",
+      "slides/49.jpg",
+      "slides/50.jpg",
+      "slides/51.jpg",
+      "slides/52.jpg",
+      "slides/53.jpg",
+      "slides/54.jpg",
+      "slides/55.jpg",
+      "slides/56.jpg",
+      "slides/57.jpg",
+      "slides/58.jpg",
+      "slides/59.jpg",
+      "slides/60.jpg",
+      "slides/61.jpg",
+      "slides/62.jpg",
+      "slides/63.jpg",
+      "slides/64.jpg",
+      "slides/65.jpg",
+      "slides/66.jpg",
+      "slides/67.jpg",
+      "slides/68.jpg",
+      "slides/69.jpg",
+      "slides/70.jpg",
+      "slides/71.jpg",
+      "slides/72.jpg",
+      "slides/73.jpg",
+      "slides/74.jpg",
+      "slides/75.jpg",
+      "slides/76.jpg",
+      "slides/77.jpg",
+      "slides/78.jpg",
+      "slides/79.jpg",
+      "slides/80.jpg",
+      "slides/81.jpg",
+      "slides/82.jpg",
+      "slides/83.jpg",
+      "slides/84.jpg",
+      "slides/85.jpg",
+      "slides/86.jpg",
+      "slides/87.jpg",
+      "slides/88.jpg",
+      "slides/89.jpg",
+      "slides/90.jpg",
+      "slides/91.jpg",
+      "slides/92.jpg",
+      "slides/93.jpg",
+      "slides/94.jpg",
+      "slides/95.jpg",
+      "slides/96.jpg",
+      "slides/97.jpg",
+      "slides/98.jpg",
+      "slides/99.jpg"
+     ]
+    },
+    {
+     "dir": "RS_reels-statics",
+     "no": "RS",
+     "title": "Reels + Statics",
+     "slides": [
+      "slides/01.jpg",
+      "slides/02.jpg",
+      "slides/03.jpg",
+      "slides/04.jpg",
+      "slides/05.jpg",
+      "slides/06.jpg",
+      "slides/07.jpg",
+      "slides/08.jpg",
+      "slides/09.jpg",
+      "slides/10.jpg",
+      "slides/11.jpg",
+      "slides/12.jpg",
+      "slides/13.jpg",
+      "slides/14.jpg",
+      "slides/15.jpg"
+     ]
+    },
+    {
+     "dir": "SIL_silent-video-50",
+     "no": "SIL",
+     "title": "Silent Video \u00b7 50",
+     "slides": [
+      "slides/01.jpg",
+      "slides/02.jpg",
+      "slides/03.jpg",
+      "slides/04.jpg",
+      "slides/05.jpg",
+      "slides/06.jpg",
+      "slides/07.jpg",
+      "slides/08.jpg",
+      "slides/09.jpg",
+      "slides/10.jpg",
+      "slides/11.jpg",
+      "slides/12.jpg",
+      "slides/13.jpg",
+      "slides/14.jpg",
+      "slides/15.jpg",
+      "slides/16.jpg",
+      "slides/17.jpg",
+      "slides/18.jpg",
+      "slides/19.jpg",
+      "slides/20.jpg",
+      "slides/21.jpg",
+      "slides/22.jpg",
+      "slides/23.jpg",
+      "slides/24.jpg",
+      "slides/25.jpg",
+      "slides/26.jpg",
+      "slides/27.jpg",
+      "slides/28.jpg",
+      "slides/29.jpg",
+      "slides/30.jpg",
+      "slides/31.jpg",
+      "slides/32.jpg",
+      "slides/33.jpg",
+      "slides/34.jpg",
+      "slides/35.jpg",
+      "slides/36.jpg",
+      "slides/37.jpg",
+      "slides/38.jpg",
+      "slides/39.jpg",
+      "slides/40.jpg",
+      "slides/41.jpg",
+      "slides/42.jpg",
+      "slides/43.jpg",
+      "slides/44.jpg",
+      "slides/45.jpg",
+      "slides/46.jpg",
+      "slides/47.jpg",
+      "slides/48.jpg",
+      "slides/49.jpg",
+      "slides/50.jpg"
+     ]
+    },
+    {
+     "dir": "VID_video-bank-20",
+     "no": "VID",
+     "title": "Video Bank \u00b7 20",
+     "slides": [
+      "slides/01.jpg",
+      "slides/02.jpg",
+      "slides/03.jpg",
+      "slides/04.jpg",
+      "slides/05.jpg",
+      "slides/06.jpg",
+      "slides/07.jpg",
+      "slides/08.jpg",
+      "slides/09.jpg",
+      "slides/10.jpg",
+      "slides/11.jpg",
+      "slides/12.jpg",
+      "slides/13.jpg",
+      "slides/14.jpg",
+      "slides/15.jpg",
+      "slides/16.jpg",
+      "slides/17.jpg",
+      "slides/18.jpg",
+      "slides/19.jpg",
+      "slides/20.jpg"
+     ]
+    }
+   ]
+  }
+ ]
+}
