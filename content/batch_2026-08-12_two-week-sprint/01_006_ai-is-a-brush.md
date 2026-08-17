@@ -73,5 +73,5 @@ H2: STILL THINK THE BRUSH
 H2: PAINTS {ALONE}.
 KW: Comment "BRUSH"
 KWNOTE: I will send the 10 direction prompts that separate work from slop. Free, no forms.
-SOFT: Follow @cyganov
+SOFT: Day 1 of 14. Receipts every morning.
 CAP: BRUSH in the comments gets the prompt list in your DMs.

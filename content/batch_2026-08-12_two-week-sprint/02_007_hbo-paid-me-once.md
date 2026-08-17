@@ -8,6 +8,8 @@ Big names buy work the same way small clients do, just with more lawyers. What t
 If you sell work with your hands or your head, this one is for your rate card.
 
 Comment PRICE and I'll send the one-page pricing rules I wish someone gave me in 2013.
+
+What is the number you are afraid to say out loud on a call?
 DM:
 Trigger: someone comments "PRICE"
 Public reply: Sent. Check your DMs.
@@ -66,10 +68,10 @@ CAP: One proposal. This week. That is the whole homework.
 === GROUP CTA :: CTA (07)
 
 === SLIDE dark
-EYEBROW: Close the loop
+EYEBROW: One rate card away
 H2: YOUR RATE CARD
 H2: IS A {STORY}.
 KW: Comment "PRICE"
 KWNOTE: I will DM the one-page pricing rules from 13 years of client work. Free.
-SOFT: Follow @cyganov
+SOFT: Day 2 of 14. Receipts every morning.
 CAP: PRICE in the comments, rules in your DMs.
