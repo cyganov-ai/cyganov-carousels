@@ -1,0 +1,11 @@
+{
+  "name": "cyganov",
+  "owner": { "name": "Roman Cyganov" },
+  "plugins": [
+    {
+      "name": "cyganov-content-ops",
+      "source": "./plugins/cyganov-content-ops",
+      "description": "Truth, prose, images, Instagram and TikTok mechanics, the Threads playbook, and the measurement layer for @cyganov."
+    }
+  ]
+}

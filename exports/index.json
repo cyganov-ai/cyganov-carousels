@@ -1,6 +1,77 @@
 {
- "generated": "2026-08-13",
+ "generated": "2026-08-20",
  "batches": [
+  {
+   "batch": "batch_2026-08-19_threads-veins",
+   "label": "2026-08-19_threads-veins",
+   "posts": [
+    {
+     "dir": "020_nouns-not-adjectives",
+     "no": "020",
+     "title": "Nouns Not Adjectives",
+     "slides": [
+      "batch_2026-08-19_threads-veins/020_nouns-not-adjectives/slides/02.jpg",
+      "batch_2026-08-19_threads-veins/020_nouns-not-adjectives/slides/03.jpg",
+      "batch_2026-08-19_threads-veins/020_nouns-not-adjectives/slides/04.jpg",
+      "batch_2026-08-19_threads-veins/020_nouns-not-adjectives/slides/05.jpg",
+      "batch_2026-08-19_threads-veins/020_nouns-not-adjectives/slides/06.jpg",
+      "batch_2026-08-19_threads-veins/020_nouns-not-adjectives/slides/07.jpg"
+     ]
+    },
+    {
+     "dir": "021_selling-the-cure",
+     "no": "021",
+     "title": "Selling The Cure",
+     "slides": [
+      "batch_2026-08-19_threads-veins/021_selling-the-cure/slides/02.jpg",
+      "batch_2026-08-19_threads-veins/021_selling-the-cure/slides/03.jpg",
+      "batch_2026-08-19_threads-veins/021_selling-the-cure/slides/04.jpg",
+      "batch_2026-08-19_threads-veins/021_selling-the-cure/slides/05.jpg",
+      "batch_2026-08-19_threads-veins/021_selling-the-cure/slides/06.jpg",
+      "batch_2026-08-19_threads-veins/021_selling-the-cure/slides/07.jpg"
+     ]
+    },
+    {
+     "dir": "022_already-in-the-dataset",
+     "no": "022",
+     "title": "Already In The Dataset",
+     "slides": [
+      "batch_2026-08-19_threads-veins/022_already-in-the-dataset/slides/02.jpg",
+      "batch_2026-08-19_threads-veins/022_already-in-the-dataset/slides/03.jpg",
+      "batch_2026-08-19_threads-veins/022_already-in-the-dataset/slides/04.jpg",
+      "batch_2026-08-19_threads-veins/022_already-in-the-dataset/slides/05.jpg",
+      "batch_2026-08-19_threads-veins/022_already-in-the-dataset/slides/06.jpg",
+      "batch_2026-08-19_threads-veins/022_already-in-the-dataset/slides/07.jpg"
+     ]
+    },
+    {
+     "dir": "023_output-not-creativity",
+     "no": "023",
+     "title": "Output Not Creativity",
+     "slides": [
+      "batch_2026-08-19_threads-veins/023_output-not-creativity/slides/02.jpg",
+      "batch_2026-08-19_threads-veins/023_output-not-creativity/slides/03.jpg",
+      "batch_2026-08-19_threads-veins/023_output-not-creativity/slides/04.jpg",
+      "batch_2026-08-19_threads-veins/023_output-not-creativity/slides/05.jpg",
+      "batch_2026-08-19_threads-veins/023_output-not-creativity/slides/06.jpg",
+      "batch_2026-08-19_threads-veins/023_output-not-creativity/slides/07.jpg"
+     ]
+    },
+    {
+     "dir": "024_hollywood-solved-this",
+     "no": "024",
+     "title": "Hollywood Solved This",
+     "slides": [
+      "batch_2026-08-19_threads-veins/024_hollywood-solved-this/slides/02.jpg",
+      "batch_2026-08-19_threads-veins/024_hollywood-solved-this/slides/03.jpg",
+      "batch_2026-08-19_threads-veins/024_hollywood-solved-this/slides/04.jpg",
+      "batch_2026-08-19_threads-veins/024_hollywood-solved-this/slides/05.jpg",
+      "batch_2026-08-19_threads-veins/024_hollywood-solved-this/slides/06.jpg",
+      "batch_2026-08-19_threads-veins/024_hollywood-solved-this/slides/07.jpg"
+     ]
+    }
+   ]
+  },
   {
    "batch": "batch_2026-08-12_two-week-sprint",
    "label": "2026-08-12_two-week-sprint",

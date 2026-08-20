@@ -166,5 +166,40 @@
   "title": "Reels + Statics",
   "folder": "batch_2026-08-10_chain-of-custody/RS_reels-statics",
   "slides": 15
+ },
+ {
+  "batch": "batch_2026-08-19_threads-veins",
+  "no": "020",
+  "title": "Nouns Not Adjectives",
+  "folder": "batch_2026-08-19_threads-veins/020_nouns-not-adjectives",
+  "slides": 6
+ },
+ {
+  "batch": "batch_2026-08-19_threads-veins",
+  "no": "021",
+  "title": "Selling The Cure",
+  "folder": "batch_2026-08-19_threads-veins/021_selling-the-cure",
+  "slides": 6
+ },
+ {
+  "batch": "batch_2026-08-19_threads-veins",
+  "no": "022",
+  "title": "Already In The Dataset",
+  "folder": "batch_2026-08-19_threads-veins/022_already-in-the-dataset",
+  "slides": 6
+ },
+ {
+  "batch": "batch_2026-08-19_threads-veins",
+  "no": "023",
+  "title": "Output Not Creativity",
+  "folder": "batch_2026-08-19_threads-veins/023_output-not-creativity",
+  "slides": 6
+ },
+ {
+  "batch": "batch_2026-08-19_threads-veins",
+  "no": "024",
+  "title": "Hollywood Solved This",
+  "folder": "batch_2026-08-19_threads-veins/024_hollywood-solved-this",
+  "slides": 6
  }
 ]

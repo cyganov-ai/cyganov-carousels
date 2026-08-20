@@ -1,0 +1,18 @@
+{
+  "name": "cyganov-content-ops",
+  "version": "0.4.0",
+  "description": "Everything between an idea and a published post for @cyganov: truth, prose, images, Instagram and TikTok mechanics, the Threads playbook, and one owner for the numbers.",
+  "author": {
+    "name": "Roman Cyganov"
+  },
+  "keywords": [
+    "social",
+    "instagram",
+    "tiktok",
+    "threads",
+    "fact-check",
+    "editing",
+    "publishing",
+    "image-generation"
+  ]
+}
