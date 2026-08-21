@@ -21,7 +21,7 @@ DM 2 (after they reply): What's the last thing of yours that got rejected and wa
 === GROUP Hook :: Hook — the opener (01–02)
 
 === SLIDE dark hook
-PHOTO: https://firebasestorage.googleapis.com/v0/b/content-forge-lo4gc.firebasestorage.app/o/users%2FA426mSG5N2ZSze8IHPxUkwd5Ym43%2Fcharacters%2FJS227GYlnIf3rLkgvPFz%2Fhistory%2F2a6fe221-3b17-4534-984a-b16506b12d55%2Fcombined.png?alt=media&token=d9a91ee3-da45-49ce-afe1-fd9a55041933
+PHOTO: https://firebasestorage.googleapis.com/v0/b/content-forge-lo4gc.firebasestorage.app/o/users%2FA426mSG5N2ZSze8IHPxUkwd5Ym43%2Fcharacters%2FJS227GYlnIf3rLkgvPFz%2Fhistory%2Fe95adee5-9b2f-490c-a187-d165f611b95d%2Fcombined.png?alt=media&token=483464a6-228e-4f4a-a52a-889b2519fa72
 STAMP: @cyganov
 CAP: Everyone can make a finished-looking thing now. Nobody was handed the eye.
 TTCAP: ai democratised output. not creativity. not the same.
@@ -67,7 +67,23 @@ H2BIG: {EYE}.
 BODY: A course can hand you a rule, and a rule is exactly what taste is not. Every useful rule of composition breaks somewhere, and knowing where is the whole job. That is why this is the last thing to get automated and the only real moat left.
 CAP: Capability is solved and getting cheaper. Taste is not on that curve.
 
-=== GROUP CTA :: CTA (07)
+=== SLIDE dark pos:top
+INDEX: 07 · What output is worth now
+H2SM: FINISHED-LOOKING
+H2SM: IS NO LONGER
+H2SM: {EVIDENCE}.
+BODY: For a century, a polished thing implied someone competent had spent time on it. That inference is dead and everyone is still running on it, which is why so much work now looks expensive and says nothing at all.
+CAP: Polish used to be a signal. It is now a default setting.
+
+=== SLIDE lime
+EYEBROW: 08 · How you would know
+H2BIG: CAN YOU SAY
+H2BIG: WHY IT IS
+H2BIG: {WRONG}?
+BODY: The test is not whether you like it. It is whether you can name the specific reason it fails, before someone tells you, and be right often enough that people start asking. That is the only measurement of taste I have found that cannot be faked.
+CAP: Liking things is cheap. Diagnosing them is not.
+
+=== GROUP CTA :: CTA (09)
 
 === SLIDE dark
 EYEBROW: Close the loop

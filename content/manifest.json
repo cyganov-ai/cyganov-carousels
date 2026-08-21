@@ -2,6 +2,41 @@
  "generated": "2026-08-20",
  "batches": [
   {
+   "dir": "content/batch_aph_carousels",
+   "label": "aph_carousels",
+   "posts": [
+    "01_A46_taste-rejection.md",
+    "02_A61_photo-model.md",
+    "03_A31_motivation-weather.md",
+    "04_A81_headcount.md",
+    "05_A91_numbered-dated.md"
+   ],
+   "photos": [],
+   "tex": {
+    "dark": "content/assets/bg-dark-default.jpg",
+    "lime": "content/assets/bg-lime-default.jpg"
+   }
+  },
+  {
+   "dir": "content/batch_2026-08-24_week3",
+   "label": "2026-08-24_week3",
+   "posts": [
+    "01_025_reach-fell.md",
+    "02_026_forty-people.md",
+    "03_027_wrong-gate.md",
+    "04_028_no-free-tier.md",
+    "05_029_photo-vs-model.md",
+    "06_015_plaster-heads.md",
+    "07_017_agents-take-excuses.md",
+    "08_018_the-pattern-showed.md"
+   ],
+   "photos": [],
+   "tex": {
+    "dark": "content/assets/bg-dark-default.jpg",
+    "lime": "content/assets/bg-lime-default.jpg"
+   }
+  },
+  {
    "dir": "content/batch_2026-08-19_threads-veins",
    "label": "2026-08-19_threads-veins",
    "posts": [

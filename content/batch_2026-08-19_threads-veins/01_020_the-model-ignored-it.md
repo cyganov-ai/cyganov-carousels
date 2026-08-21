@@ -21,7 +21,7 @@ DM 2 (after they reply): What are you generating most — people, product, or pl
 === GROUP Hook :: Hook — the opener (01–02)
 
 === SLIDE dark hook
-PHOTO: https://firebasestorage.googleapis.com/v0/b/content-forge-lo4gc.firebasestorage.app/o/users%2FA426mSG5N2ZSze8IHPxUkwd5Ym43%2Fcharacters%2FJS227GYlnIf3rLkgvPFz%2Fhistory%2F0000a461-3959-4304-ae79-ee6da517893c%2Fcombined.png?alt=media&token=b6a431d1-cc95-40c9-95a7-5b4e48c83086
+PHOTO: https://firebasestorage.googleapis.com/v0/b/content-forge-lo4gc.firebasestorage.app/o/users%2FA426mSG5N2ZSze8IHPxUkwd5Ym43%2Fcharacters%2FJS227GYlnIf3rLkgvPFz%2Fhistory%2F62a4b6e1-57d2-4bf2-b016-11909b88ea4c%2Fcombined.png?alt=media&token=e3424abe-dd28-4cca-abc0-e51b87d43bce
 STAMP: @cyganov
 CAP: Four adjectives. Zero effect. Here is why.
 TTCAP: you typed cinematic. the model ignored it.
@@ -64,7 +64,23 @@ H2BIG: THE {PROBLEM}.
 BODY: Every tool sells the same promise: describe what you want, get it. So people describe what they want, in the language of wanting, and get the flat average of everyone else describing the same want. The interface is honest. The instruction is wrong.
 CAP: Average output is not a skill problem. It is a marketing problem.
 
-=== GROUP CTA :: CTA (07)
+=== SLIDE dark pos:top
+INDEX: 07 · The swap, run live
+H2SM: SAME SEED.
+H2SM: SAME MODEL.
+H2SM: DIFFERENT {WORLD}.
+BODY: "Cinematic portrait, beautiful lighting" and "85mm, overcast at 4pm, one north window, no fill, Portra 400" are the same request. One of them the model can act on. Change nothing else and the second version stops looking like everyone else's output.
+CAP: Same afternoon, same settings. Only the vocabulary moved.
+
+=== SLIDE lime
+EYEBROW: 08 · The tell you are still guessing
+H2BIG: IF YOU CANNOT
+H2BIG: PHOTOGRAPH IT,
+H2BIG: DO NOT {TYPE} IT.
+BODY: One rule catches almost everything. Could a camera have recorded this word? Brushed steel, yes. Overcast, yes. Stunning, no — nobody has ever pointed a lens at stunning. Delete every word that fails and the prompt gets shorter and better at once.
+CAP: One question, applied word by word. It is brutal and it works.
+
+=== GROUP CTA :: CTA (09)
 
 === SLIDE dark
 EYEBROW: Close the loop

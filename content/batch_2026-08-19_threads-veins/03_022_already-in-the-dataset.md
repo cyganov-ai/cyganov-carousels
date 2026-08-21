@@ -19,7 +19,7 @@ DM 2 (after they reply): Is this for you, or for someone you're helping?
 === GROUP Hook :: Hook — the opener (01–02)
 
 === SLIDE dark hook
-PHOTO: https://firebasestorage.googleapis.com/v0/b/content-forge-lo4gc.firebasestorage.app/o/users%2FA426mSG5N2ZSze8IHPxUkwd5Ym43%2Fcharacters%2FJS227GYlnIf3rLkgvPFz%2Fhistory%2Fce9a9cf9-637b-4fd5-8c5c-cb3c74509725%2Fcombined.png?alt=media&token=827b08bc-ee38-4279-b8df-cf57f1325734
+PHOTO: https://firebasestorage.googleapis.com/v0/b/content-forge-lo4gc.firebasestorage.app/o/users%2FA426mSG5N2ZSze8IHPxUkwd5Ym43%2Fcharacters%2FJS227GYlnIf3rLkgvPFz%2Fhistory%2F703d43c8-790f-4a83-bf33-24caf9288ab7%2Fcombined.png?alt=media&token=6cf4e510-9b4f-4836-9c75-e67556439cee
 STAMP: @cyganov
 CAP: Nobody signed anything. That is the point.
 TTCAP: you never gave permission. it happened anyway.
@@ -63,7 +63,23 @@ H2BIG: SO I SAY THIS.
 BODY: I am not neutral here and I will not pretend to be. I spent a career making this technology work, we build FaceShield, and I would rather hand you the takedown route for free than watch another year of people finding out the hard way.
 CAP: Building it is exactly why I keep talking about it.
 
-=== GROUP CTA :: CTA (07)
+=== SLIDE dark pos:top
+INDEX: 07 · What "already in" means
+H2SM: NOT A FILE
+H2SM: WITH YOUR
+H2SM: {NAME} ON IT.
+BODY: People imagine a folder somewhere labelled with their name. It does not work like that. Your face contributed to a statistical shape alongside millions of others, which is worse in one specific way — there is nothing to point at and demand back.
+CAP: Nothing to delete is not the same as nothing to worry about.
+
+=== SLIDE lime
+EYEBROW: 08 · The part that does work
+H2BIG: SPECIFIC
+H2BIG: MATERIAL. NAMED
+H2BIG: {HOST}. FAST.
+BODY: You cannot unpick the training. You can absolutely get a specific image or video taken down from a specific place, and the process is faster and more boring than people expect. That is where the leverage actually is, so that is where the DM points you.
+CAP: Aim at the copy that is hurting you, not at the abstraction.
+
+=== GROUP CTA :: CTA (09)
 
 === SLIDE dark
 EYEBROW: Close the loop

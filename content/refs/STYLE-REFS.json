@@ -1,0 +1,321 @@
+{
+ "_what": "Reference ledger for hook-image generation. Rotation is mandatory: pick the graphic-design pin with the lowest uses, break ties by oldest last_used. Never repeat a pin until every pin in the pool has been used once. Update uses/last_used in the same turn you generate.",
+ "_rule_set_by_roman": "2026-08-20. The attached example for a hook comes from the graphic-design board ONLY, one pin per hook. The outfits board is read and written into the prompt as wardrobe, never attached. The scenes board is not used for hooks.",
+ "boards": {
+  "graphic-design": "https://ru.pinterest.com/cyganovroman/graphic-design/",
+  "outfits": "https://ru.pinterest.com/cyganovroman/mens-casual-dress-outfits/",
+  "scenes": "https://ru.pinterest.com/cyganovroman/scenes/"
+ },
+ "style_pool": [
+  {
+   "id": "S01",
+   "url": "https://i.pinimg.com/736x/a9/a9/c0/a9a9c0817a01b64c5054379b10e98c21.jpg",
+   "teaches": "Studio staging on a painted blue-grey backdrop. Subject head to toe in one saturated colour (canary puffer, striped beanie), seated on a mint plinth, one foil-balloon prop. Warm even studio light, no location.",
+   "camera": "Square-on, eye level, subject centred",
+   "uses": 1,
+   "last_used": "Nº 022 (2026-08-20)"
+  },
+  {
+   "id": "S02",
+   "url": "https://i.pinimg.com/736x/72/54/b2/7254b2d39922bb11d64779f3f45ab7f7.jpg",
+   "teaches": "One cheap material fills the frame edge to edge in a single saturated colour — a bed of red tomatoes — with the face half-swallowed by it. Teal wraparound shades the only clash.",
+   "camera": "Straight overhead, tight, subject lying in the material",
+   "uses": 1,
+   "last_used": "Nº 020 (2026-08-20)"
+  },
+  {
+   "id": "S03",
+   "url": "https://i.pinimg.com/736x/f9/a5/bb/f9a5bb38c7bdf85cab3cce00da3a6e4e.jpg",
+   "teaches": "Scale joke played straight — an adult riding a tiny white toy convertible on a path before a clipped hedge. Plain daylight, campaign framing, thin caption strip at the bottom.",
+   "camera": "Wide, side-on, full body, generous ground",
+   "uses": 1,
+   "last_used": "Nº 024 (2026-08-20)"
+  },
+  {
+   "id": "S04",
+   "url": "https://i.pinimg.com/736x/6f/13/a2/6f13a24d8ed8519cd094b6ad980c3d80.jpg",
+   "teaches": "A mundane activity relocated where it does not belong — a barbecue on a bare concrete rooftop. Nineties colour-block sweatshirt, denim shorts, white socks. Flat grey sky, no gloss.",
+   "camera": "Eye level, medium wide, horizon high",
+   "uses": 0,
+   "last_used": null
+  },
+  {
+   "id": "S05",
+   "url": "https://i.pinimg.com/736x/68/da/b8/68dab8ee65208ad3e265ac4040008dbe.jpg",
+   "teaches": "Monochrome interior — a teal velvet sofa filling the frame, pale blue nightwear against it — with one absurd vessel, a whole pineapple drunk through a straw. Entirely unbothered.",
+   "camera": "Eye level, subject reclining across the frame",
+   "uses": 0,
+   "last_used": null
+  },
+  {
+   "id": "S06",
+   "url": "https://i.pinimg.com/736x/e8/b1/4a/e8b14aa02d8d1c3842ce094164723eac.jpg",
+   "teaches": "The house template — the pin carrying its own printed prompt. Symmetrical motorway lane, traffic queued behind, a yellow plastic sun lounger dead centre, red suit, full blue sky.",
+   "camera": "Slightly lowered eye level, dead centre, symmetrical, deep depth",
+   "uses": 1,
+   "last_used": "pre-020 style test",
+   "text_on_pin": "Carries visible text — the prompt must explicitly forbid copying any handle, watermark, caption or year from it."
+  },
+  {
+   "id": "S07",
+   "url": "https://i.pinimg.com/736x/94/47/83/9447836e9be9fdc7bb058b1a820b505a.jpg",
+   "teaches": "Mass of cheap plastic against a wrecked object — a gold hatchback packed to the roof with rainbow ball-pit balls, spilling across an industrial forecourt. Big sky, cartoon clouds.",
+   "camera": "Wide, straight-on, subject small beside the object",
+   "uses": 1,
+   "last_used": "Nº 018 (2026-08-20)"
+  },
+  {
+   "id": "S08",
+   "url": "https://i.pinimg.com/736x/ee/e3/f3/eee3f3d5af044decfd34147c886a5c8d.jpg",
+   "teaches": "Luxury absurdity in motion — surfing in a pale-pink jacket and purple thigh boots while spraying champagne and holding flowers. Real water, wardrobe entirely wrong for the activity.",
+   "camera": "Long lens, side-on, subject mid-action, sea behind",
+   "uses": 0,
+   "last_used": null
+  },
+  {
+   "id": "S09",
+   "url": "https://i.pinimg.com/736x/97/b0/05/97b005331755d1f8b3022587609a0bc5.jpg",
+   "teaches": "Studio surrealism with poster furniture — a man in an olive suit working on a laptop in a pink velvet armchair fully ablaze, lilac seamless backdrop.",
+   "camera": "Square-on, eye level, subject centred against seamless",
+   "uses": 1,
+   "last_used": "Nº 023 (2026-08-20)",
+   "text_on_pin": "Carries visible text — the prompt must explicitly forbid copying any handle, watermark, caption or year from it."
+  },
+  {
+   "id": "S10",
+   "url": "https://i.pinimg.com/736x/21/ae/b5/21aeb5df6ecae7cf40d8753e5d1322ae.jpg",
+   "teaches": "Accessory clash on a plain wall — navy suit, pink knitted beanie, iridescent shades, inflatable flamingo ring, seated on a teal cooler, tennis balls on concrete. Colour carried entirely by props.",
+   "camera": "Square-on, eye level, seated on the prop, bare wall behind",
+   "uses": 0,
+   "last_used": null,
+   "text_on_pin": "Carries visible text — the prompt must explicitly forbid copying any handle, watermark, caption or year from it."
+  },
+  {
+   "id": "S11",
+   "url": "https://i.pinimg.com/736x/15/a0/57/15a057eebfb58cecfa0bad433c95165b.jpg",
+   "teaches": "A complete domestic living room — sofa, rug, lamp, wallpaper, family seated watching TV — built at full scale in the middle of Times Square while the city carries on around it. Interior transplanted into the street.",
+   "camera": "Wide, straight-on, the room reading as a stage set inside the city",
+   "uses": 1,
+   "last_used": "Nº 008 (2026-08-20)"
+  },
+  {
+   "id": "S12",
+   "url": "https://i.pinimg.com/736x/df/54/a9/df54a9e884f489cc1b3d3e1e5d9e4de6.jpg",
+   "teaches": "A purple-felt pool table dropped in orange dunes, two players in white and canary tracksuits mid-game, shot from directly above. Purple against orange, no context, no explanation.",
+   "camera": "Straight overhead, aerial, the table as a graphic rectangle",
+   "uses": 0,
+   "last_used": null
+  },
+  {
+   "id": "S13",
+   "url": "https://i.pinimg.com/736x/fb/c0/7b/fbc07bd0eb5bac1ae414056032521c80.jpg",
+   "teaches": "A man in a black suit standing waist-deep in open sea under a heavy storm sky, holding a folded newspaper, unbothered. Cold desaturated blue, one figure, no shore.",
+   "camera": "Eye level from the water, subject centred, horizon high",
+   "uses": 1,
+   "last_used": "Nº 029 (2026-08-20)"
+  },
+  {
+   "id": "S14",
+   "url": "https://i.pinimg.com/736x/d3/27/95/d3279585763c17cb2af01515ccf49b6a.jpg",
+   "teaches": "Two men in pink towel turbans and dark sunglasses on a rooftop with beers and tinned food. Pastel pink against sky blue, absolute deadpan, cheap holiday props.",
+   "camera": "Eye level, seated pair, sky behind",
+   "uses": 0,
+   "last_used": null
+  },
+  {
+   "id": "S15",
+   "url": "https://i.pinimg.com/736x/5e/5d/0b/5e5d0b9b121eb5a35884206d0214eac2.jpg",
+   "teaches": "A single flat mint-green oval cut into a green lawn, a man's torso appearing through it while his shoes stand separately below. One clean geometric shape doing all the work.",
+   "camera": "Straight-on, flat, the shape centred on grass",
+   "uses": 0,
+   "last_used": null,
+   "moderation": "AIGE pre-submission moderation rejected three separate rewordings of a prompt built on this pin. Cause never identified. Do not use it; pick the next pin instead."
+  },
+  {
+   "id": "S16",
+   "url": "https://i.pinimg.com/736x/f0/f0/72/f0f0729d47f1e01f29db0b5a46a967e7.jpg",
+   "teaches": "A huge painted desert backdrop propped across a real city street with a rider on a black horse in front of it. A fake landscape inserted into a real one, seams visible on purpose.",
+   "camera": "Wide, straight-on, street receding either side of the flat",
+   "uses": 1,
+   "last_used": "Nº 026 (2026-08-20)"
+  },
+  {
+   "id": "S17",
+   "url": "https://i.pinimg.com/736x/ee/a2/93/eea293f333abc19ee9d9a1b203d1c6c3.jpg",
+   "teaches": "Overhead — a man in a colour-block striped shirt lying spread-eagled on a lawn surrounded by miniature model houses and a toy pool. Giant-among-models scale play.",
+   "camera": "Straight overhead, subject flat on the ground, models around him",
+   "uses": 1,
+   "last_used": "Nº 015 (2026-08-20)"
+  },
+  {
+   "id": "S18",
+   "url": "https://i.pinimg.com/736x/a1/92/fb/a192fb16ba130125c4a915bc8504432b.jpg",
+   "teaches": "A small white BAR structure standing alone on an empty beach with two or three people at it. Minimal architecture, huge empty landscape, red lettering.",
+   "camera": "Wide, flat daylight, structure small and centred",
+   "uses": 1,
+   "last_used": "Nº 027 (2026-08-20)",
+   "text_on_pin": "Carries visible text — the prompt must explicitly forbid copying any handle, watermark, caption or year from it."
+  },
+  {
+   "id": "S19",
+   "url": "https://i.pinimg.com/736x/fc/49/2c/fc492c5ed4c0c55cbb95615278abf4a3.jpg",
+   "teaches": "Two figures in a bare windswept field beside a collapsing telegraph pole. Muted green and blue, melancholy, nothing saturated — the quiet end of the board.",
+   "camera": "Wide, low horizon, figures small",
+   "uses": 1,
+   "last_used": "Nº 025 (2026-08-20)"
+  },
+  {
+   "id": "S20",
+   "url": "https://i.pinimg.com/736x/ac/45/6a/ac456ad1069f89c4b51a3a5de98efd3c.jpg",
+   "teaches": "A pine tree hung with a full suit, shirt, tie and shoes as if it were a wardrobe, ladder leaning against it, clean blue sky. Objects suspended in nature, no person.",
+   "camera": "Straight-on, tree centred, sky flat behind",
+   "uses": 1,
+   "last_used": "Nº 017 (2026-08-20)"
+  },
+  {
+   "id": "S21",
+   "url": "https://i.pinimg.com/736x/93/26/0a/93260a92716c3cbee021121954769ebc.jpg",
+   "teaches": "People completely hidden inside a tree canopy with only their legs, shoes and suitcases visible below. The concealment is the whole joke.",
+   "camera": "Straight-on, foliage filling the upper two thirds",
+   "uses": 0,
+   "last_used": null
+  },
+  {
+   "id": "S22",
+   "url": "https://i.pinimg.com/736x/e9/c2/04/e9c204a91ef3b3bcb5de60d3f3bf33ae.jpg",
+   "teaches": "A woman in a red dress swinging a white sheet in a dark wood, everything in motion blur except the red. Movement as the subject, one saturated note against dark green.",
+   "camera": "Eye level, slow shutter, subject mid-motion",
+   "uses": 0,
+   "last_used": null
+  },
+  {
+   "id": "S23",
+   "url": "https://i.pinimg.com/736x/71/7a/30/717a3006968828634a21e8a7657a48f7.jpg",
+   "teaches": "A person upside down inside a cardboard box in tall grass, only legs and shoes out. Plain brown box, plain green field, no explanation offered.",
+   "camera": "Straight-on, low, box and legs centred in grass",
+   "uses": 0,
+   "last_used": null
+  },
+  {
+   "id": "S24",
+   "url": "https://i.pinimg.com/736x/ff/f5/aa/fff5aaeb986aa353a2786011ce1fc2d8.jpg",
+   "teaches": "Two children at a handmade cardboard campfire with cut-paper flames in front of a painted alpine backdrop. Everything visibly fake and played completely straight.",
+   "camera": "Eye level, seated pair, painted flat behind",
+   "uses": 0,
+   "last_used": null
+  },
+  {
+   "id": "S25",
+   "url": "https://i.pinimg.com/736x/a1/3e/ec/a13eec5d0c08c6cfa0d17a5e5a9f9849.jpg",
+   "teaches": "A figure in a red suit balanced on a precarious stack of wooden tables in a wheat field, one arm raised. Height, risk and absurd construction, warm flat daylight.",
+   "camera": "Wide, low angle, tower centred against sky",
+   "uses": 1,
+   "last_used": "Nº 028 (2026-08-20)"
+  }
+ ],
+ "wardrobe_pool": [
+  {
+   "id": "W02",
+   "look": "Chocolate-brown suede bomber, grey crewneck, dark indigo baggy jeans, navy cap",
+   "uses": 2,
+   "last_used": "Nº 018 (2026-08-20)"
+  },
+  {
+   "id": "W03",
+   "look": "Off-white boxy printed tee, wide black trousers, red cap, red over-ear headphones",
+   "uses": 1,
+   "last_used": "Nº 021 (2026-08-20)"
+  },
+  {
+   "id": "W04",
+   "look": "Forest-green polo, pale blue baggy denim, white socks, brown leather loafers, layered silver rings",
+   "uses": 2,
+   "last_used": "Nº 017 (2026-08-20)"
+  },
+  {
+   "id": "W05",
+   "look": "Mint-green sweatshirt, yellow checked bucket hat, grey scarf, gold chain, black trousers",
+   "uses": 2,
+   "last_used": "Nº 008 (2026-08-20)"
+  },
+  {
+   "id": "W06",
+   "look": "Cream overshirt worn open over a white tee, relaxed collar",
+   "uses": 1,
+   "last_used": "Nº 015 (2026-08-20)"
+  },
+  {
+   "id": "W07",
+   "look": "Black overshirt, grey tee, black leather belt, tortoiseshell sunglasses",
+   "uses": 1,
+   "last_used": "Nº 025 (2026-08-20)"
+  },
+  {
+   "id": "W08",
+   "look": "All-black textured knit and matching trousers, magenta socks, black leather loafers",
+   "uses": 1,
+   "last_used": "Nº 022 (2026-08-20)"
+  },
+  {
+   "id": "W09",
+   "look": "Black leather trench, black beret, patterned cross-body bag, dark sunglasses",
+   "uses": 1,
+   "last_used": "Nº 028 (2026-08-20)"
+  },
+  {
+   "id": "W10",
+   "look": "Black leather bomber, black trousers, narrow white sunglasses",
+   "uses": 1,
+   "last_used": "Nº 029 (2026-08-20)"
+  },
+  {
+   "id": "W11",
+   "look": "Black ribbed knit cardigan, white tee, black trousers, sunglasses hung on the placket, steel watch",
+   "uses": 1,
+   "last_used": "Nº 026 (2026-08-20)"
+  },
+  {
+   "id": "W12",
+   "look": "Black fitted tee, very wide black pleated trousers, white sneakers",
+   "uses": 1,
+   "last_used": "Nº 027 (2026-08-20)"
+  }
+ ],
+ "_wardrobe_note": "Read from the outfits board, written into the prompt as text. Never attached as a reference image. His actual register is dark, textured, relaxed tailoring with ONE colour accent — not bright head-to-toe tracksuits. Plain black with no texture and no accent is the failure mode he named.",
+ "camera_pool_not_for_hooks": [
+  {
+   "id": "C02",
+   "frame": "Straight overhead from the ceiling corner, wide angle, the room reading as a flat plan"
+  },
+  {
+   "id": "C03",
+   "frame": "Tight close-up on hands at a counter, warm backlight, shallow depth"
+  },
+  {
+   "id": "C04",
+   "frame": "Over-desk eye level, subject leaning in, deep room behind, window light"
+  },
+  {
+   "id": "C05",
+   "frame": "Extreme close-up on the face with graphic cards composited over it"
+  },
+  {
+   "id": "C06",
+   "frame": "Side-on tracking, subject horizontal in mid-air beside a moving car, desert"
+  },
+  {
+   "id": "C07",
+   "frame": "Wide, subject small on a road, one hard graphic colour element cutting the frame"
+  },
+  {
+   "id": "C08",
+   "frame": "Straight overhead, subject lying on a striped sunbed, symmetrical"
+  },
+  {
+   "id": "C09",
+   "frame": "Very low angle looking up past a foreground object to sky and rooftops"
+  }
+ ],
+ "_camera_note": "From the scenes board. Roman ruled these out as attached references for hooks. Kept for reels and body-slide art direction only.",
+ "_pool_note": "25 pins pulled from the graphic-design board via its RSS feed (board page grid does not render for automation; /cyganovroman/graphic-design.rss returns 25 items with image URLs). The board holds 58 pins; RSS caps at 25. Re-pull when the pool is exhausted."
+}

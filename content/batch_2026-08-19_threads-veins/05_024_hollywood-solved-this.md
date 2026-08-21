@@ -21,7 +21,7 @@ DM 2 (after they reply): Which step does your current process actually skip?
 === GROUP Hook :: Hook — the opener (01–02)
 
 === SLIDE dark hook
-PHOTO: https://firebasestorage.googleapis.com/v0/b/content-forge-lo4gc.firebasestorage.app/o/users%2FA426mSG5N2ZSze8IHPxUkwd5Ym43%2Fcharacters%2FJS227GYlnIf3rLkgvPFz%2Fhistory%2Fb90a6df1-96ad-4bda-928d-d690082be1a1%2Fcombined.png?alt=media&token=6087b57b-dbcf-46f6-9b5f-b9b074013f4f
+PHOTO: https://firebasestorage.googleapis.com/v0/b/content-forge-lo4gc.firebasestorage.app/o/users%2FA426mSG5N2ZSze8IHPxUkwd5Ym43%2Fcharacters%2FJS227GYlnIf3rLkgvPFz%2Fhistory%2Fdb68a1f4-8b2c-4af0-a7da-3bcc16288bb0%2Fcombined.png?alt=media&token=2685978f-676c-4c8e-9e3a-c5830b28d359
 STAMP: @cyganov
 CAP: The solution existed. It was thrown away for speed.
 TTCAP: film solved this in the nineties. the browser skipped it.
@@ -67,7 +67,21 @@ H2BIG: {KEEP} IT.
 BODY: No conspiracy and no failure. The chain cost days, the browser offered seconds, and there was no rule saying you had to carry it across. I am not nostalgic — most of film production was miserable — but that specific part worked and we dropped it for speed.
 CAP: We did not lose the answer. We declined to pay for it.
 
-=== GROUP CTA :: CTA (07)
+=== SLIDE dark pos:top
+INDEX: 07 · Steps three and four
+H2SM: A DATE. AND
+H2SM: A WAY {BACK}.
+BODY: Every asset carried a date and a route to the person who approved it. Not for ethics points — so that when something went wrong eighteen months later, you could find out what happened instead of guessing. Provenance is a debugging tool that happens to also be a protection.
+CAP: It was built for blame. That is why it worked.
+
+=== SLIDE lime
+EYEBROW: 08 · What it costs now
+H2BIG: ABOUT TEN
+H2BIG: {MINUTES}.
+BODY: The version I run is four lines in a text file per asset: what it came from, when, who said yes, and when the yes expires. It is not a studio. It is a habit that takes ten minutes a week and it is the entire difference between a record and a shrug.
+CAP: The expensive part was the people. The structure is free.
+
+=== GROUP CTA :: CTA (09)
 
 === SLIDE dark
 EYEBROW: Close the loop

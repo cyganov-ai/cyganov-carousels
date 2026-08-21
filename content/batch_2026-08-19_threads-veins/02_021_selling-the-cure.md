@@ -21,7 +21,7 @@ DM 2 (after they reply): What was the stat that made you look this up?
 === GROUP Hook :: Hook — the opener (01–02)
 
 === SLIDE dark hook
-PHOTO: https://firebasestorage.googleapis.com/v0/b/content-forge-lo4gc.firebasestorage.app/o/users%2FA426mSG5N2ZSze8IHPxUkwd5Ym43%2Fcharacters%2FJS227GYlnIf3rLkgvPFz%2Fhistory%2F8261d6e2-3fce-433b-a36d-97d946e26dc6%2Fcombined.png?alt=media&token=a75aef4d-6ffb-41d4-a23f-c7840364ca69
+PHOTO: https://firebasestorage.googleapis.com/v0/b/content-forge-lo4gc.firebasestorage.app/o/users%2FA426mSG5N2ZSze8IHPxUkwd5Ym43%2Fcharacters%2FJS227GYlnIf3rLkgvPFz%2Fhistory%2F93c699c6-96a1-49b9-90f4-d0ebd898a9be%2Fcombined.png?alt=media&token=5d39b008-b84a-470a-bddb-71c5307451ba
 STAMP: @cyganov
 CAP: Check who paid for the study before you check whether it is frightening.
 TTCAP: the scary deepfake number was published by someone selling the fix.
@@ -66,7 +66,21 @@ H2BIG: {NUMBER} IS NOT.
 BODY: Likeness misuse is happening and it is getting cheaper. That part I will defend anywhere. What I will not defend is a percentage nobody can trace, and you should not have to accept the second thing to take the first one seriously.
 CAP: You can believe the problem and still refuse the statistic.
 
-=== GROUP CTA :: CTA (07)
+=== SLIDE dark pos:top
+INDEX: 07 · How a number travels
+H2SM: STUDY. PRESS.
+H2SM: COMMON {KNOWLEDGE}.
+BODY: A vendor funds research. Research produces a figure with caveats. Press reports the figure and drops the caveats because they do not fit the headline. Six months later it is quoted with no source at all, by people who would never have accepted it from the vendor directly.
+CAP: Nobody lied at any step. The lie is the assembly.
+
+=== SLIDE lime
+EYEBROW: 08 · What a real one looks like
+H2BIG: A DENOMINATOR
+H2BIG: YOU CAN {SEE}.
+BODY: Good research tells you what was counted, out of what, and what it was compared against. If a figure arrives without a denominator, it is not a measurement — it is a shape with a percent sign after it, and shapes are very easy to make frightening.
+CAP: Ask what it is a percentage of. Most of them cannot answer.
+
+=== GROUP CTA :: CTA (09)
 
 === SLIDE dark
 EYEBROW: Close the loop
