@@ -56,6 +56,7 @@ CAP: Bad vocabulary produces bad law. Reliably.
 EYEBROW: The credential
 STAT: 13
 SUB: Years building synthetic humans, including for HBO, Warner Bros., EA and PUBG, starting before the word existed.
+STAMP: Nº 032 · 5/7 · {O}
 CAP: Not a take from outside. A report from inside.
 
 === SLIDE lime

@@ -54,6 +54,7 @@ CAP: A speed bump is useful. It is not a wall.
 EYEBROW: The test you can run
 STAT: 1
 SUB: Screenshot. That is the entire experiment. Take one of a labelled image and put the result through any detector you like.
+STAMP: Nº 030 · 3/7 · {S}
 CAP: You do not need me for this one. Go and check.
 
 === SLIDE lime

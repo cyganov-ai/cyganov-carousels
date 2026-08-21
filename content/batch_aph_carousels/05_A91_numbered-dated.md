@@ -41,4 +41,5 @@ EYEBROW: 05 · Try it on me
 H2BIG: COME BACK
 H2BIG: AND {CHECK}.
 BODY: Every number on this account has a date attached. Pick one, wait, and see whether it held. If it did not, I would rather you say so here than quietly stop reading.
+STAMP: Nº A91 · 7/7 · {Y}
 CAP: The invitation is genuine. Bookmark and return.

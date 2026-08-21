@@ -1,2 +1,5 @@
-_to_delete/
 .DS_Store
+_to_delete/
+_tmp*/
+*.zip
+AUTOPUBLISH-PROBE.txt

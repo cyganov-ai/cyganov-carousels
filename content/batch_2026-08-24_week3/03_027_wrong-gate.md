@@ -54,6 +54,7 @@ CAP: Specific gaps open. Vague gaps close the tab.
 EYEBROW: Where mine died
 STAT: 0
 SUB: Accounts reached by a post of mine on 19 August. One image, one line, no gap. It failed at gate one and never got to two.
+STAMP: Nº 027 · 1/7 · {C}
 CAP: I am not describing other people's failures here.
 
 === SLIDE lime

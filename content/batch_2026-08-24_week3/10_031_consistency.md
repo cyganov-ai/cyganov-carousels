@@ -56,6 +56,7 @@ CAP: The honest version of a small dataset is a small claim.
 EYEBROW: What got cut
 STAT: 33
 SUB: Percent of my queue killed by one question, including two posts I was pleased with.
+STAMP: Nº 031 · 4/7 · {T}
 CAP: The queue got shorter. That was the point.
 
 === SLIDE lime

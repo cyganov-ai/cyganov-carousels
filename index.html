@@ -154,6 +154,15 @@ button:focus-visible{outline:2px solid var(--lime);outline-offset:2px}
   rgba(11,11,12,.55) 0%,rgba(11,11,12,0) 34%,rgba(11,11,12,var(--scrim)) 72%,#0B0B0C 100%)}
 .photo.empty{background:radial-gradient(120% 78% at 64% 24%,#2E2E33 0%,#1A1A1D 40%,#0B0B0C 76%)}
 .photo.empty .scrim,.photo.empty .tint{display:none}
+/* BAKED HOOKS (2026-08-21, Roman: no black gradient on hook slides).
+   The generated hook image is the finished slide - headline, stamp and all.
+   Every overlay the design system adds is damage here, and the bottom gradient
+   was eating the picture. Show the photo and nothing else. */
+.slide.baked .scrim,.slide.baked .tint,.slide.baked .grain,
+.slide.baked .head,.slide.baked .stamp,.slide.baked .count,
+.slide.baked .tex,.slide.baked .soft,.slide.baked .ghost{display:none}
+.slide.baked .photo,.slide.baked .ph{position:absolute;inset:0}
+.slide.baked .ph{background-size:cover;background-position:center;filter:none}
 .photo.empty .phlabel{display:block}
 .phlabel{display:none;position:absolute;top:calc(430*var(--u));left:calc(var(--margin)*var(--u));
   font-family:var(--mono);font-size:calc(20*var(--u));letter-spacing:.14em;
@@ -800,6 +809,10 @@ function buildSlide(sl,idx,total,post,tex){
   if(sl.safe)h+='<div class="safeguide"></div>';
   h+='<div class="grain"></div>'+TT_GUIDE+'<div class="drop"></div>';
   d.innerHTML=h;
+  /* A photo slide with no typography of its own is a BAKED hook: the generated
+     image already carries the headline and the No stamp. Render it naked so the
+     viewer shows exactly what Buffer will publish. */
+  if(hasPhoto && !inner.trim()) d.classList.add('baked');
   d.dataset.pos=sl.pos; if(sl.hook)d.dataset.hook='1'; if(sl.safe)d.dataset.safe='1';
   return d;
 }

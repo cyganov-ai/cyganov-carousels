@@ -54,6 +54,7 @@ CAP: Style is a vibe. Attributes are instructions.
 EYEBROW: My own receipt
 STAT: 5
 SUB: Images I made this week on a single reference. All five came out looking like siblings — same light, same framing, same palette.
+STAMP: Nº 033 · 6/7 · {D}
 CAP: I am the worked example here, not the expert.
 
 === SLIDE lime

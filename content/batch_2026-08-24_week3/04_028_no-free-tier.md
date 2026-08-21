@@ -57,6 +57,7 @@ CAP: The bottleneck moved from making to choosing. Nobody updated.
 EYEBROW: The honest caveat
 STAT: 6
 SUB: Years of art school before I could reliably tell. I do not think that is the only route, but I do think there is no route that is fast.
+STAMP: Nº 028 · 2/7 · {U}
 CAP: Anyone selling you a fast one is selling you the tool again.
 
 === SLIDE lime
